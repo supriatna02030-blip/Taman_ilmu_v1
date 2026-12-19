@@ -1,0 +1,497 @@
+[
+ {
+  "ar": "الرَّحْمَنُ",
+  "lat": "Ar-Rahman",
+  "arti": "Maha Pengasih"
+ },
+ {
+  "ar": "الرَّحِيمُ",
+  "lat": "Ar-Rahim",
+  "arti": "Maha Penyayang"
+ },
+ {
+  "ar": "الْمَلِكُ",
+  "lat": "Al-Malik",
+  "arti": "Maha Merajai"
+ },
+ {
+  "ar": "الْقُدُّوسُ",
+  "lat": "Al-Quddus",
+  "arti": "Maha Suci"
+ },
+ {
+  "ar": "السَّلَامُ",
+  "lat": "As-Salam",
+  "arti": "Maha Memberi Kesejahteraan"
+ },
+ {
+  "ar": "الْمُؤْمِنُ",
+  "lat": "Al-Mu'min",
+  "arti": "Maha Memberi Keamanan"
+ },
+ {
+  "ar": "الْمُهَيْمِنُ",
+  "lat": "Al-Muhaimin",
+  "arti": "Maha Mengatur"
+ },
+ {
+  "ar": "الْعَزِيزُ",
+  "lat": "Al-'Aziz",
+  "arti": "Maha Perkasa"
+ },
+ {
+  "ar": "الْجَبَّارُ",
+  "lat": "Al-Jabbar",
+  "arti": "Maha Kuasa"
+ },
+ {
+  "ar": "الْمُتَكَبِّرُ",
+  "lat": "Al-Mutakabbir",
+  "arti": "Maha Megah"
+ },
+ {
+  "ar": "الْخَالِقُ",
+  "lat": "Al-Khaliq",
+  "arti": "Maha Pencipta"
+ },
+ {
+  "ar": "الْبَارِئُ",
+  "lat": "Al-Bari'",
+  "arti": "Maha Mengadakan"
+ },
+ {
+  "ar": "الْمُصَوِّرُ",
+  "lat": "Al-Mushawwir",
+  "arti": "Maha Membentuk Rupa"
+ },
+ {
+  "ar": "الْغَفَّارُ",
+  "lat": "Al-Ghaffar",
+  "arti": "Maha Pengampun"
+ },
+ {
+  "ar": "الْقَهَّارُ",
+  "lat": "Al-Qahhar",
+  "arti": "Maha Memaksa"
+ },
+ {
+  "ar": "الْوَهَّابُ",
+  "lat": "Al-Wahhab",
+  "arti": "Maha Pemberi Karunia"
+ },
+ {
+  "ar": "الرَّزَّاقُ",
+  "lat": "Ar-Razzaq",
+  "arti": "Maha Pemberi Rezeki"
+ },
+ {
+  "ar": "الْفَتَّاحُ",
+  "lat": "Al-Fattah",
+  "arti": "Maha Pembuka Rahmat"
+ },
+ {
+  "ar": "الْعَلِيمُ",
+  "lat": "Al-'Alim",
+  "arti": "Maha Mengetahui"
+ },
+ {
+  "ar": "الْقَابِضُ",
+  "lat": "Al-Qabidh",
+  "arti": "Maha Menyempitkan"
+ },
+ {
+  "ar": "الْبَاسِطُ",
+  "lat": "Al-Basith",
+  "arti": "Maha Melapangkan"
+ },
+ {
+  "ar": "الْخَافِضُ",
+  "lat": "Al-Khafidh",
+  "arti": "Maha Merendahkan"
+ },
+ {
+  "ar": "الرَّافِعُ",
+  "lat": "Ar-Rafi'",
+  "arti": "Maha Meninggikan"
+ },
+ {
+  "ar": "الْمُعِزُّ",
+  "lat": "Al-Mu'izz",
+  "arti": "Maha Memuliakan"
+ },
+ {
+  "ar": "الْمُذِلُّ",
+  "lat": "Al-Mudzill",
+  "arti": "Maha Menghinakan"
+ },
+ {
+  "ar": "السَّمِيعُ",
+  "lat": "As-Sami'",
+  "arti": "Maha Mendengar"
+ },
+ {
+  "ar": "الْبَصِيرُ",
+  "lat": "Al-Bashir",
+  "arti": "Maha Melihat"
+ },
+ {
+  "ar": "الْحَكَمُ",
+  "lat": "Al-Hakam",
+  "arti": "Maha Menetapkan"
+ },
+ {
+  "ar": "الْعَدْلُ",
+  "lat": "Al-'Adl",
+  "arti": "Maha Adil"
+ },
+ {
+  "ar": "اللَّطِيفُ",
+  "lat": "Al-Lathif",
+  "arti": "Maha Lembut"
+ },
+ {
+  "ar": "الْخَبِيرُ",
+  "lat": "Al-Khabir",
+  "arti": "Maha Mengenal"
+ },
+ {
+  "ar": "الْحَلِيمُ",
+  "lat": "Al-Halim",
+  "arti": "Maha Penyantun"
+ },
+ {
+  "ar": "الْعَظِيمُ",
+  "lat": "Al-'Azhim",
+  "arti": "Maha Agung"
+ },
+ {
+  "ar": "الْغَفُورُ",
+  "lat": "Al-Ghafur",
+  "arti": "Maha Pengampun"
+ },
+ {
+  "ar": "الشَّكُورُ",
+  "lat": "Asy-Syakur",
+  "arti": "Maha Mensyukuri"
+ },
+ {
+  "ar": "الْعَلِيُّ",
+  "lat": "Al-'Aliy",
+  "arti": "Maha Tinggi"
+ },
+ {
+  "ar": "الْكَبِيرُ",
+  "lat": "Al-Kabir",
+  "arti": "Maha Besar"
+ },
+ {
+  "ar": "الْحَفِيظُ",
+  "lat": "Al-Hafizh",
+  "arti": "Maha Memelihara"
+ },
+ {
+  "ar": "الْمُقِيتُ",
+  "lat": "Al-Muqit",
+  "arti": "Maha Pemberi Kecukupan"
+ },
+ {
+  "ar": "الْحَسِيبُ",
+  "lat": "Al-Hasib",
+  "arti": "Maha Membuat Perhitungan"
+ },
+ {
+  "ar": "الْجَلِيلُ",
+  "lat": "Al-Jalil",
+  "arti": "Maha Luhur"
+ },
+ {
+  "ar": "الْكَرِيمُ",
+  "lat": "Al-Karim",
+  "arti": "Maha Mulia"
+ },
+ {
+  "ar": "الرَّقِيبُ",
+  "lat": "Ar-Raqib",
+  "arti": "Maha Mengawasi"
+ },
+ {
+  "ar": "الْمُجِيبُ",
+  "lat": "Al-Mujib",
+  "arti": "Maha Mengabulkan"
+ },
+ {
+  "ar": "الْوَاسِعُ",
+  "lat": "Al-Wasi'",
+  "arti": "Maha Luas"
+ },
+ {
+  "ar": "الْحَكِيمُ",
+  "lat": "Al-Hakim",
+  "arti": "Maha Bijaksana"
+ },
+ {
+  "ar": "الْوَدُودُ",
+  "lat": "Al-Wadud",
+  "arti": "Maha Mencintai"
+ },
+ {
+  "ar": "الْمَجِيدُ",
+  "lat": "Al-Majid",
+  "arti": "Maha Mulia"
+ },
+ {
+  "ar": "الْبَاعِثُ",
+  "lat": "Al-Ba'its",
+  "arti": "Maha Membangkitkan"
+ },
+ {
+  "ar": "الشَّهِيدُ",
+  "lat": "Asy-Syahid",
+  "arti": "Maha Menyaksikan"
+ },
+ {
+  "ar": "الْحَقُّ",
+  "lat": "Al-Haqq",
+  "arti": "Maha Benar"
+ },
+ {
+  "ar": "الْوَكِيلُ",
+  "lat": "Al-Wakil",
+  "arti": "Maha Memelihara Urusan"
+ },
+ {
+  "ar": "الْقَوِيُّ",
+  "lat": "Al-Qawiy",
+  "arti": "Maha Kuat"
+ },
+ {
+  "ar": "الْمَتِينُ",
+  "lat": "Al-Matin",
+  "arti": "Maha Kokoh"
+ },
+ {
+  "ar": "الْوَلِيُّ",
+  "lat": "Al-Waliy",
+  "arti": "Maha Melindungi"
+ },
+ {
+  "ar": "الْحَمِيدُ",
+  "lat": "Al-Hamid",
+  "arti": "Maha Terpuji"
+ },
+ {
+  "ar": "الْمُحْصِي",
+  "lat": "Al-Muhshi",
+  "arti": "Maha Menghitung"
+ },
+ {
+  "ar": "الْمُبْدِئُ",
+  "lat": "Al-Mubdi'",
+  "arti": "Maha Memulai"
+ },
+ {
+  "ar": "الْمُعِيدُ",
+  "lat": "Al-Mu'id",
+  "arti": "Maha Mengembalikan"
+ },
+ {
+  "ar": "الْمُحْيِي",
+  "lat": "Al-Muhyi",
+  "arti": "Maha Menghidupkan"
+ },
+ {
+  "ar": "الْمُمِيتُ",
+  "lat": "Al-Mumit",
+  "arti": "Maha Mematikan"
+ },
+ {
+  "ar": "الْحَيُّ",
+  "lat": "Al-Hayy",
+  "arti": "Maha Hidup"
+ },
+ {
+  "ar": "الْقَيُّومُ",
+  "lat": "Al-Qayyum",
+  "arti": "Maha Mandiri"
+ },
+ {
+  "ar": "الْوَاجِدُ",
+  "lat": "Al-Wajid",
+  "arti": "Maha Menemukan"
+ },
+ {
+  "ar": "الْمَاجِدُ",
+  "lat": "Al-Majid",
+  "arti": "Maha Mulia"
+ },
+ {
+  "ar": "الْوَاحِدُ",
+  "lat": "Al-Wahid",
+  "arti": "Maha Esa"
+ },
+ {
+  "ar": "الْأَحَدُ",
+  "lat": "Al-Ahad",
+  "arti": "Maha Tunggal"
+ },
+ {
+  "ar": "الصَّمَدُ",
+  "lat": "Ash-Shamad",
+  "arti": "Maha Dibutuhkan"
+ },
+ {
+  "ar": "الْقَادِرُ",
+  "lat": "Al-Qadir",
+  "arti": "Maha Kuasa"
+ },
+ {
+  "ar": "الْمُقْتَدِرُ",
+  "lat": "Al-Muqtadir",
+  "arti": "Maha Berkuasa"
+ },
+ {
+  "ar": "الْمُقَدِّمُ",
+  "lat": "Al-Muqaddim",
+  "arti": "Maha Mendahulukan"
+ },
+ {
+  "ar": "الْمُؤَخِّرُ",
+  "lat": "Al-Mu'akhkhir",
+  "arti": "Maha Mengakhirkan"
+ },
+ {
+  "ar": "الْأَوَّلُ",
+  "lat": "Al-Awwal",
+  "arti": "Maha Awal"
+ },
+ {
+  "ar": "الْآخِرُ",
+  "lat": "Al-Akhir",
+  "arti": "Maha Akhir"
+ },
+ {
+  "ar": "الظَّاهِرُ",
+  "lat": "Azh-Zhahir",
+  "arti": "Maha Nyata"
+ },
+ {
+  "ar": "الْبَاطِنُ",
+  "lat": "Al-Bathin",
+  "arti": "Maha Tersembunyi"
+ },
+ {
+  "ar": "الْوَالِي",
+  "lat": "Al-Wali",
+  "arti": "Maha Memerintah"
+ },
+ {
+  "ar": "الْمُتَعَالِي",
+  "lat": "Al-Muta'ali",
+  "arti": "Maha Tinggi"
+ },
+ {
+  "ar": "الْبَرُّ",
+  "lat": "Al-Barr",
+  "arti": "Maha Dermawan"
+ },
+ {
+  "ar": "التَّوَّابُ",
+  "lat": "At-Tawwab",
+  "arti": "Maha Penerima Taubat"
+ },
+ {
+  "ar": "الْمُنْتَقِمُ",
+  "lat": "Al-Muntaqim",
+  "arti": "Maha Pemberi Balasan"
+ },
+ {
+  "ar": "الْعَفُوُّ",
+  "lat": "Al-'Afuww",
+  "arti": "Maha Pemaaf"
+ },
+ {
+  "ar": "الرَّءُوفُ",
+  "lat": "Ar-Ra'uf",
+  "arti": "Maha Pengasih"
+ },
+ {
+  "ar": "مَالِكُ الْمُلْكِ",
+  "lat": "Malikul Mulk",
+  "arti": "Penguasa Kerajaan"
+ },
+ {
+  "ar": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+  "lat": "Dzul Jalali wal Ikram",
+  "arti": "Pemilik Kebesaran dan Kemuliaan"
+ },
+ {
+  "ar": "الْمُقْسِطُ",
+  "lat": "Al-Muqsith",
+  "arti": "Maha Adil"
+ },
+ {
+  "ar": "الْجَامِعُ",
+  "lat": "Al-Jami'",
+  "arti": "Maha Mengumpulkan"
+ },
+ {
+  "ar": "الْغَنِيُّ",
+  "lat": "Al-Ghaniy",
+  "arti": "Maha Kaya"
+ },
+ {
+  "ar": "الْمُغْنِي",
+  "lat": "Al-Mughni",
+  "arti": "Maha Memberi Kekayaan"
+ },
+ {
+  "ar": "الْمَانِعُ",
+  "lat": "Al-Mani'",
+  "arti": "Maha Mencegah"
+ },
+ {
+  "ar": "الضَّارُّ",
+  "lat": "Adh-Dharr",
+  "arti": "Maha Memberi Mudarat"
+ },
+ {
+  "ar": "النَّافِعُ",
+  "lat": "An-Nafi'",
+  "arti": "Maha Memberi Manfaat"
+ },
+ {
+  "ar": "النُّورُ",
+  "lat": "An-Nur",
+  "arti": "Maha Bercahaya"
+ },
+ {
+  "ar": "الْهَادِي",
+  "lat": "Al-Hadi",
+  "arti": "Maha Pemberi Petunjuk"
+ },
+ {
+  "ar": "الْبَدِيعُ",
+  "lat": "Al-Badi'",
+  "arti": "Maha Pencipta Tanpa Contoh"
+ },
+ {
+  "ar": "الْبَاقِي",
+  "lat": "Al-Baqi",
+  "arti": "Maha Kekal"
+ },
+ {
+  "ar": "الْوَارِثُ",
+  "lat": "Al-Warits",
+  "arti": "Maha Pewaris"
+ },
+ {
+  "ar": "الرَّشِيدُ",
+  "lat": "Ar-Rasyid",
+  "arti": "Maha Pandai"
+ },
+ {
+  "ar": "الصَّبُورُ",
+  "lat": "Ash-Shabur",
+  "arti": "Maha Sabar"
+ }
+]
