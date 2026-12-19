@@ -1,0 +1,42 @@
+[
+ {
+  "grp": "Setelah Salat",
+  "title": "Ayat Kursi Setelah Salat Fardu",
+  "ar": "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+  "lat": "",
+  "arti": "Dianjurkan dibaca setelah setiap salat fardu. QS. Al-Baqarah: 255.",
+  "target": 1
+ },
+ {
+  "grp": "Umum",
+  "title": "Empat Kalimat yang Dicintai Allah",
+  "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ",
+  "lat": "Subhanallah, walhamdulillah, wa la ilaha illallah, wallahu akbar.",
+  "arti": "Maha Suci Allah, segala puji bagi Allah, tiada tuhan selain Allah, dan Allah Maha Besar.",
+  "target": 33
+ },
+ {
+  "grp": "Umum",
+  "title": "Tasbih Agung",
+  "ar": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+  "lat": "Subhanallahil 'azhim wa bihamdih.",
+  "arti": "Maha Suci Allah Yang Maha Agung dan dengan memuji-Nya.",
+  "target": 33
+ },
+ {
+  "grp": "Umum",
+  "title": "Memohon Pertolongan dengan Rahmat-Nya",
+  "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
+  "lat": "Ya Hayyu ya Qayyum, birahmatika astaghits.",
+  "arti": "Wahai Yang Maha Hidup, wahai Yang Maha Mengurus makhluk-Nya, dengan rahmat-Mu aku memohon pertolongan.",
+  "target": 33
+ },
+ {
+  "grp": "Umum",
+  "title": "Rabbi Ighfir Li",
+  "ar": "رَبِّ اغْفِرْ لِي",
+  "lat": "Rabbighfir li.",
+  "arti": "Ya Tuhanku, ampunilah aku.",
+  "target": 33
+ }
+]
