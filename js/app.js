@@ -1,0 +1,305 @@
+/* TamanIlmu — logika aplikasi. Data dimuat oleh js/loader.js dari folder data/. */
+/* ===== CORE ===== */
+const $=id=>document.getElementById(id);
+const IC={
+home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h13"/>',
+doa:'<path d="M12 21V9M12 9c0-3-2-5-6-5 0 4 2 6 6 5zM12 12c0-3 2-5 6-5 0 4-2 6-6 5z"/>',
+beads:'<circle cx="12" cy="5" r="2"/><circle cx="18" cy="9" r="2"/><circle cx="18" cy="16" r="2"/><circle cx="12" cy="20" r="2"/><circle cx="6" cy="16" r="2"/><circle cx="6" cy="9" r="2"/>',
+star:'<path d="M12 2l2.4 4.6 5.1-1.1-1.1 5.1L23 12l-4.6 2.4 1.1 5.1-5.1-1.1L12 22l-2.4-4.6-5.1 1.1 1.1-5.1L1 12l4.6-2.4-1.1-5.1 5.1 1.1z"/>',
+bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',
+moon:'<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>',
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+gear:'<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
+copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/>',
+share:'<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.3M8.2 13.2l7.6 4.3"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+flame:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',
+heart:'<path d="M12 21c-4-3-8-6-8-10a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 11c0 4-4 7-8 10z"/>',
+right:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+left:'<path d="M19 12H5M11 6l-6 6 6 6"/>',
+close:'<path d="M6 6l12 12M18 6L6 18"/>',
+shuffle:'<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/>'
+};
+const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const pad=n=>String(n).padStart(2,"0");
+const dkey=d=>{d=d||new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const dayIdx=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const norm=s=>String(s).toLowerCase();
+
+let S={favs:store.get("ti2_favs",null),theme:store.get("ti2_theme","system"),ar:store.get("ti2_ar","m"),latin:store.get("ti2_latin",true),
+  hafal:store.get("ti2_hafal",[]),read:store.get("ti2_read",[]),streak:store.get("ti2_streak",{last:"",n:0}),dz:store.get("ti2_dz",{d:"",c:{}})};
+if(S.favs===null){ /* pindahkan data versi sebelumnya */
+  const old=store.get("tamanIlmuFavorites",[]);
+  S.favs=(Array.isArray(old)?old:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<15).map(i=>"k:"+i);
+  if(store.get("tamanIlmuDark",false)===true&&S.theme==="system")S.theme="dark";
+  store.set("ti2_favs",S.favs);store.set("ti2_theme",S.theme);
+}
+const V={page:"home",kCat:"Semua",kQ:"",dCat:"Semua",dQ:"",dzTab:"Pagi",aQ:"",aF:0,mTab:"renungan",mTag:"Semua",sTab:"k"};
+const HOST_THEME=document.documentElement.getAttribute("data-theme");
+
+/* ===== THEME & SETTINGS ===== */
+const AR={s:"1.5rem",m:"1.9rem",l:"2.4rem"};
+const isDark=()=>S.theme==="dark"||(S.theme==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);
+function applyTheme(){
+  const r=document.documentElement;
+  if(S.theme!=="system")r.setAttribute("data-theme",S.theme);
+  else if(HOST_THEME)r.setAttribute("data-theme",HOST_THEME);else r.removeAttribute("data-theme");
+  $("btnTheme").innerHTML=ic(isDark()?"sun":"moon");
+}
+function applyAr(){document.documentElement.style.setProperty("--ar-size",AR[S.ar]||AR.m)}
+function toggleTheme(){S.theme=isDark()?"light":"dark";store.set("ti2_theme",S.theme);applyTheme();if(V.page==="setelan")renderPage("setelan")}
+function setTheme(v){S.theme=v;store.set("ti2_theme",v);applyTheme();renderPage("setelan")}
+function setAr(v){S.ar=v;store.set("ti2_ar",v);applyAr();renderPage("setelan")}
+function toggleLatin(){S.latin=!S.latin;store.set("ti2_latin",S.latin);renderPage("setelan")}
+function twoStep(btn,fn){
+  if(btn.dataset.armed){fn();return}
+  const o=btn.textContent;btn.dataset.armed="1";btn.textContent="Ketuk lagi untuk konfirmasi";
+  setTimeout(()=>{if(btn.isConnected&&btn.dataset.armed){delete btn.dataset.armed;btn.textContent=o}},3000);
+}
+function resetDz(){S.dz={d:dkey(),c:{}};store.set("ti2_dz",S.dz);toast("Hitungan dzikir hari ini direset");renderPage("setelan")}
+function clearFavs(){S.favs=[];store.set("ti2_favs",S.favs);toast("Semua simpanan dihapus");renderPage("setelan")}
+function resetHafal(){S.hafal=[];store.set("ti2_hafal",S.hafal);toast("Progres hafalan direset");renderPage("setelan")}
+
+/* ===== UTIL ===== */
+let toastT;
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),2000)}
+function copyText(t){
+  const ok=()=>toast("Teks disalin");
+  const fb=()=>{const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.appendChild(a);a.select();let r=false;try{r=document.execCommand("copy")}catch(e){}a.remove();r?ok():toast("Tidak bisa menyalin, salin manual")};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb();
+}
+const wa=t=>"https://wa.me/?text="+encodeURIComponent(t);
+const foot="\n\n— TamanIlmu, Kajian 5 Menit Setiap Hari";
+const T={
+  k:i=>{const a=KAJIAN[i];return a.title+"\n\n"+a.p.join("\n\n")+"\n\n\""+a.q+"\""+foot},
+  d:i=>{const d=DOA[i];return d.title+"\n\n"+d.ar+"\n"+d.lat+"\n\""+d.arti+"\"\n("+d.src+")"+foot},
+  a:i=>{const a=ASMA[i];return a.n+". "+a.ar+" ("+a.lat+")\n"+a.arti+foot},
+  m:i=>"\""+MOTIVASI[i].q+"\""+foot,
+  r:i=>{const r=RENUNGAN[i];return r.t+"\n\n"+r.ar+"\n\""+r.arti+"\" ("+r.ref+")"+foot},
+  z:i=>{const d=DZIKIR[i];return d.title+"\n\n"+d.ar+(d.lat?"\n"+d.lat:"")+"\n"+d.arti+foot}
+};
+function cp(k,i){copyText(T[k](i))}
+const isFav=k=>S.favs.includes(k);
+function favBtn(k){return `<button class="act${isFav(k)?" on":""}" data-fav="${k}" aria-pressed="${isFav(k)}" onclick="toggleFav('${k}')">${ic("bookmark")}<span>${isFav(k)?"Tersimpan":"Simpan"}</span></button>`}
+function cpBtn(k,i){return `<button class="act" onclick="cp('${k}',${i})" aria-label="Salin">${ic("copy")}<span>Salin</span></button>`}
+function shBtn(k,i){return `<a class="act" href="${wa(T[k](i))}" target="_blank" rel="noopener" aria-label="Bagikan ke WhatsApp">${ic("share")}<span>Bagikan</span></a>`}
+function refreshFav(){document.querySelectorAll("[data-fav]").forEach(b=>{const on=isFav(b.dataset.fav);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.querySelector("span").textContent=on?"Tersimpan":"Simpan"})}
+function toggleFav(k){
+  const h=isFav(k);S.favs=h?S.favs.filter(x=>x!==k):[...S.favs,k];store.set("ti2_favs",S.favs);
+  toast(h?"Dihapus dari simpanan":"Disimpan");refreshFav();if(V.page==="simpan")renderPage("simpan");
+}
+const ptitle=(t,s)=>`<div class="ptitle"><div><h2>${t}</h2><p>${s}</p></div></div>`;
+const searchBox=(id,ph,val,fn)=>`<label class="search">${ic("search")}<input id="${id}" type="search" placeholder="${ph}" value="${val}" oninput="${fn}(this.value)" autocomplete="off"></label>`;
+const chipsHtml=(arr,cur,fn)=>arr.map((c,i)=>`<button class="chip" aria-pressed="${c===cur}" onclick="${fn}(${i})">${c}</button>`).join("");
+const tabsHtml=(arr,cur,fn)=>`<div class="tabs" role="tablist">${arr.map(([k,l])=>`<button role="tab" aria-selected="${k===cur}" onclick="${fn}('${k}')">${l}</button>`).join("")}</div>`;
+const empty=m=>`<div class="empty">${m}</div>`;
+
+/* ===== STREAK ===== */
+function markRead(i){
+  if(!S.read.includes(i)){S.read.push(i);store.set("ti2_read",S.read)}
+  const t=dkey(),y=dkey(new Date(Date.now()-864e5));
+  if(S.streak.last!==t){S.streak={last:t,n:S.streak.last===y?S.streak.n+1:1};store.set("ti2_streak",S.streak)}
+}
+const streakNow=()=>{const t=dkey(),y=dkey(new Date(Date.now()-864e5));return(S.streak.last===t||S.streak.last===y)?S.streak.n:0};
+
+/* ===== SHEET ===== */
+function openSheet(h){
+  $("panel").innerHTML=h;$("sheet").hidden=false;document.body.style.overflow="hidden";$("panel").scrollTop=0;refreshFav();
+  const c=$("panel").querySelector("[data-close]");if(c)c.focus();
+}
+function closeSheet(){$("sheet").hidden=true;document.body.style.overflow=""}
+const closeBtn=`<button class="ibtn" data-close onclick="closeSheet()" aria-label="Tutup">${ic("close")}</button>`;
+$("sheet").addEventListener("click",e=>{if(e.target.id==="sheet")closeSheet()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
+
+/* ===== ROUTER ===== */
+const DOCK=[["home","home","Beranda"],["kajian","book","Kajian"],["doa","doa","Doa"],["dzikir","beads","Dzikir"],["asma","star","Asma"]];
+function go(p){
+  closeSheet();V.page=p;
+  document.querySelectorAll(".page").forEach(e=>e.hidden=e.id!=="p-"+p);
+  document.querySelectorAll("#dock button").forEach(b=>b.setAttribute("aria-current",b.dataset.p===p?"page":"false"));
+  renderPage(p);window.scrollTo({top:0});
+}
+function renderPage(p){const f=PAGES[p];if(f)$("p-"+p).innerHTML=f()}
+
+/* ===== BERANDA ===== */
+function hijri(){
+  try{const M=["Muharram","Safar","Rabiulawal","Rabiulakhir","Jumadilawal","Jumadilakhir","Rajab","Syaban","Ramadan","Syawal","Zulkaidah","Zulhijah"];
+    const p={};new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric"}).formatToParts(new Date()).forEach(x=>{p[x.type]=x.value});
+    const y=parseInt(p.year,10),mo=parseInt(p.month,10),d=parseInt(p.day,10);
+    if(!(y>1300&&y<1700)||!(mo>=1&&mo<=12)||!d)return"";return d+" "+M[mo-1]+" "+y+" H"}catch(e){return""}
+}
+function pageHome(){
+  const h=new Date().getHours(),g=h<4?"Selamat malam":h<11?"Selamat pagi":h<15?"Selamat siang":h<18?"Selamat sore":"Selamat malam";
+  const di=dayIdx(),ki=di%KAJIAN.length,ai=di%ASMA.length,doi=di%DOA.length,mi=di%MOTIVASI.length,ri=di%RENUNGAN.length;
+  const k=KAJIAN[ki],a=ASMA[ai],d=DOA[doi],m=MOTIVASI[mi],r=RENUNGAN[ri];
+  const date=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),hj=hijri();
+  const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
+  return `<div class="hero">
+    <div class="meta"><span class="pill">${date}</span>${hj?`<span class="pill">${hj}</span>`:""}</div>
+    <h1>${g}. <em>Luangkan 5 menit</em> untuk mendekat kepada Allah.</h1>
+    <p class="sub">Belajar sedikit setiap hari. Semoga ilmu yang sederhana menjadi jalan menuju perubahan yang besar.</p>
+    <button class="btn light" onclick="openKajian(${ki})">${ic("book")} Baca kajian hari ini</button>
+    <div class="ayah"><div class="ar" lang="ar">${r.ar}</div><small>${r.arti} (${r.ref})</small></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>${streakNow()}</b><span>Hari beruntun membaca</span></div>
+    <div class="stat"><b>${S.read.length}</b><span>Kajian sudah dibaca</span></div>
+    <div class="stat"><b>${S.hafal.length}<small style="font-size:.8rem;color:var(--muted)">/99</small></b><span>Asmaul Husna dihafal</span></div>
+  </div>
+  <div><div class="sec-head"><h3>Jelajahi</h3></div><div class="tiles">${tiles.map(t=>`<button class="tile" onclick="go('${t[0]}')"><span class="ico">${ic(t[1])}</span><b>${t[2]}</b><span>${t[3]}</span></button>`).join("")}</div></div>
+  <div><div class="sec-head"><h3>Hari ini</h3></div><div class="daily">
+    <div class="card"><span class="badge">${k.cat}</span><h4>${k.title}</h4><p class="d">${k.p[0].slice(0,120).trim()}…</p><div class="row"><span class="muted">${k.min} menit baca</span><button class="btn sm" onclick="openKajian(${ki})">Baca ${ic("right")}</button></div></div>
+    <button class="card asma-hero" onclick="openAsma(${ai})" style="cursor:pointer"><span class="badge gold">Asmaul Husna hari ini</span><div class="ar" lang="ar">${a.ar}</div><b>${a.lat}</b><p class="d">${a.arti}</p></button>
+    <div class="card"><span class="badge">Doa · ${d.cat}</span><h4>${d.title}</h4><div class="item"><div class="arabic" lang="ar" style="font-size:1.55rem;margin:6px 0">${d.ar}</div></div><p class="d">${d.arti}</p><div class="actions">${favBtn("d:"+doi)}${cpBtn("d",doi)}</div></div>
+  </div></div>
+  <div class="quote-strip"><span class="badge gold">Penyemangat</span><q style="margin-top:10px">${m.q}</q><div class="actions" style="padding-top:12px">${favBtn("m:"+mi)}${cpBtn("m",mi)}${shBtn("m",mi)}</div></div>`;
+}
+
+/* ===== KAJIAN ===== */
+const KCATS=["Semua",...new Set(KAJIAN.map(a=>a.cat))];
+function kCard(i){const a=KAJIAN[i];return `<article class="card item"><div><span class="badge">${a.cat}</span></div><h4>${a.title}</h4><p class="d">${a.p[0].slice(0,118).trim()}…</p><div class="row"><span class="muted">${a.min} menit baca</span><div class="actions" style="padding:0">${favBtn("k:"+i)}<button class="btn sm" onclick="openKajian(${i})">Baca</button></div></div></article>`}
+function kList(){
+  const q=norm(V.kQ),rows=KAJIAN.map((a,i)=>i).filter(i=>{const a=KAJIAN[i];return(V.kCat==="Semua"||a.cat===V.kCat)&&(!q||norm(a.title+" "+a.cat+" "+a.p.join(" ")).includes(q))});
+  return rows.length?rows.map(kCard).join(""):empty("Belum ada kajian yang cocok. Coba kata kunci lain.");
+}
+function pageKajian(){
+  return ptitle("Kajian",KAJIAN.length+" kajian singkat, masing-masing sekitar 2 sampai 3 menit.")+searchBox("kQ","Cari judul, tema, atau isi kajian",V.kQ,"setKQ")+`<div class="chips" id="kChips">${chipsHtml(KCATS,V.kCat,"setKCat")}</div><div class="list" id="kList">${kList()}</div>`;
+}
+function setKQ(v){V.kQ=v;$("kList").innerHTML=kList();refreshFav()}
+function setKCat(i){V.kCat=KCATS[i];$("kChips").innerHTML=chipsHtml(KCATS,V.kCat,"setKCat");$("kList").innerHTML=kList();refreshFav()}
+function openKajian(i){
+  const a=KAJIAN[i],n=KAJIAN.length,pv=(i+n-1)%n,nx=(i+1)%n;markRead(i);
+  openSheet(`<div class="top"><span class="badge">${a.cat} · ${a.min} menit</span>${closeBtn}</div><h2>${a.title}</h2>
+  ${a.p.map((x,j)=>`<p${j?"":' class="lead"'}>${x}</p>`).join("")}
+  <div class="intisari">${a.q}</div>
+  <div class="amalan">${ic("check")}<div><small>Amalan hari ini</small>${a.a}</div></div>
+  <div class="src">Rujukan: ${a.ref}</div>
+  <div class="actions">${favBtn("k:"+i)}${cpBtn("k",i)}${shBtn("k",i)}</div>
+  <div class="nav"><button class="btn ghost sm" onclick="openKajian(${pv})">${ic("left")} Sebelumnya</button><button class="btn ghost sm" onclick="openKajian(${nx})">Berikutnya ${ic("right")}</button></div>`);
+}
+
+/* ===== DOA ===== */
+const DCATS=["Semua",...new Set(DOA.map(d=>d.cat))];
+function dCard(i){const d=DOA[i];return `<article class="card item"><div><span class="badge">${d.cat}</span></div><h4>${d.title}</h4><div class="arabic" lang="ar">${d.ar}</div>${S.latin?`<div class="latin">${d.lat}</div>`:""}<div class="arti">${d.arti}</div><div class="src">${d.src}</div><div class="actions">${favBtn("d:"+i)}${cpBtn("d",i)}${shBtn("d",i)}</div></article>`}
+function dList(){
+  const q=norm(V.dQ),rows=DOA.map((d,i)=>i).filter(i=>{const d=DOA[i];return(V.dCat==="Semua"||d.cat===V.dCat)&&(!q||norm(d.title+" "+d.arti+" "+d.lat+" "+d.cat).includes(q))});
+  return rows.length?rows.map(dCard).join(""):empty("Doa tidak ditemukan. Coba kata kunci lain.");
+}
+function pageDoa(){return ptitle("Doa Harian",DOA.length+" doa dengan teks Arab, latin dan terjemahan.")+searchBox("dQ","Cari doa, misalnya makan, tidur, orang tua",V.dQ,"setDQ")+`<div class="chips" id="dChips">${chipsHtml(DCATS,V.dCat,"setDCat")}</div><div class="list" id="dList">${dList()}</div>`}
+function setDQ(v){V.dQ=v;$("dList").innerHTML=dList();refreshFav()}
+function setDCat(i){V.dCat=DCATS[i];$("dChips").innerHTML=chipsHtml(DCATS,V.dCat,"setDCat");$("dList").innerHTML=dList();refreshFav()}
+
+/* ===== DZIKIR ===== */
+const DGROUPS=[["Pagi","Pagi"],["Petang","Petang"],["Setelah Salat","Setelah Salat"],["Umum","Umum"]];
+function dzC(){const t=dkey();if(S.dz.d!==t){S.dz={d:t,c:{}};store.set("ti2_dz",S.dz)}return S.dz.c}
+function dzCard(i){
+  const d=DZIKIR[i],c=dzC()[i]||0,long=d.ar.length>110;
+  return `<article class="card item dz"><div><span class="badge">${d.grp}</span></div><h4>${d.title}</h4>
+  <div class="arabic" lang="ar"${long?' style="font-size:1.5rem;line-height:2.2"':""}>${d.ar}</div>${d.lat&&S.latin?`<div class="latin">${d.lat}</div>`:""}<div class="arti">${d.arti}</div>
+  <div class="count"><button class="tap" id="tap${i}" onclick="tapDz(${i})" aria-label="Hitung ${d.title}"><span class="bar" id="bar${i}"></span><span>Ketuk untuk menghitung</span><b id="cnt${i}"></b></button><button class="act" onclick="resetOne(${i})" aria-label="Ulangi hitungan">Ulang</button></div>
+  <div class="actions" style="padding-top:10px">${cpBtn("z",i)}${shBtn("z",i)}</div></article>`;
+}
+function updTap(i){
+  const d=DZIKIR[i],c=dzC()[i]||0,b=$("tap"+i);if(!b)return;
+  $("cnt"+i).textContent=c+" / "+d.target;$("bar"+i).style.width=Math.min(100,c/d.target*100)+"%";b.classList.toggle("done",c>=d.target);
+}
+function updDzSum(){
+  const ids=DZIKIR.map((d,i)=>i).filter(i=>DZIKIR[i].grp===V.dzTab),done=ids.filter(i=>(dzC()[i]||0)>=DZIKIR[i].target).length;
+  const e=$("dzSum");if(e)e.textContent=done+" dari "+ids.length+" selesai hari ini";
+}
+function tapDz(i){
+  const c=dzC(),d=DZIKIR[i];c[i]=(c[i]||0)+1;store.set("ti2_dz",S.dz);updTap(i);updDzSum();
+  if(c[i]===d.target){toast("Target tercapai, masyaAllah");if(navigator.vibrate)try{navigator.vibrate(60)}catch(e){}}
+  else if(navigator.vibrate)try{navigator.vibrate(15)}catch(e){}
+}
+function resetOne(i){dzC()[i]=0;store.set("ti2_dz",S.dz);updTap(i);updDzSum()}
+function dzList(){return DZIKIR.map((d,i)=>i).filter(i=>DZIKIR[i].grp===V.dzTab).map(dzCard).join("")}
+function pageDzikir(){
+  const hint={"Pagi":"Dibaca setelah Subuh hingga matahari naik.","Petang":"Dibaca setelah Asar hingga Magrib.","Setelah Salat":"Dibaca setelah salat fardu.","Umum":"Kapan saja, dengan hitungan target."}[V.dzTab];
+  return `<div class="ptitle"><div><h2>Dzikir</h2><p>${hint} Hitungan direset otomatis setiap hari.</p></div><span class="muted" id="dzSum"></span></div>`+tabsHtml(DGROUPS,V.dzTab,"setDz")+`<div class="list" id="dzList">${dzList()}</div>`;
+}
+function setDz(k){V.dzTab=k;renderPage("dzikir");initDz()}
+function initDz(){DZIKIR.forEach((d,i)=>{if(d.grp===V.dzTab)updTap(i)});updDzSum()}
+
+/* ===== ASMAUL HUSNA ===== */
+const AFILT=["Semua","Sudah hafal","Belum hafal"];
+function aGrid(){
+  const q=norm(V.aQ),rows=ASMA.filter(a=>{const h=S.hafal.includes(a.n);return(V.aF===0||(V.aF===1&&h)||(V.aF===2&&!h))&&(!q||norm(a.lat+" "+a.arti).includes(q)||String(a.n)===q)});
+  return rows.length?rows.map(a=>`<button class="acell${S.hafal.includes(a.n)?" hafal":""}" onclick="openAsma(${a.n-1})"><span class="no">${a.n}</span><div class="ar" lang="ar">${a.ar}</div><b>${a.lat}</b><span>${a.arti}</span></button>`).join(""):empty("Nama tidak ditemukan.");
+}
+function aProg(){const n=S.hafal.length;return `<div class="row" style="margin:0 0 8px;display:flex;justify-content:space-between"><b>${n} dari 99 dihafal</b><span class="muted">${Math.round(n/99*100)}%</span></div><div class="progress"><i style="width:${n/99*100}%"></i></div>`}
+function pageAsma(){
+  return ptitle("Asmaul Husna","99 nama Allah yang indah. Ketuk nama untuk melihat artinya dan menandai hafalan.")+
+  `<div class="card" style="text-align:center"><div class="arabic" lang="ar" style="text-align:center;margin:0">وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا</div><div class="arti">Hanya milik Allah asmaul husna, maka bermohonlah kepada-Nya dengan menyebut asmaul husna itu. (QS. Al-A'raf: 180)</div></div>
+  <div class="card" id="aProg">${aProg()}</div>`+
+  searchBox("aQ","Cari nama, arti, atau nomor",V.aQ,"setAQ")+`<div class="chips" id="aChips">${chipsHtml(AFILT,AFILT[V.aF],"setAF")}</div><div class="agrid" id="aGrid">${aGrid()}</div>`;
+}
+function setAQ(v){V.aQ=v;$("aGrid").innerHTML=aGrid()}
+function setAF(i){V.aF=i;$("aChips").innerHTML=chipsHtml(AFILT,AFILT[i],"setAF");$("aGrid").innerHTML=aGrid()}
+function openAsma(i){
+  const a=ASMA[i],n=ASMA.length,pv=(i+n-1)%n,nx=(i+1)%n,h=S.hafal.includes(a.n);
+  openSheet(`<div class="top"><span class="badge gold">Nama ke-${a.n} dari 99</span>${closeBtn}</div>
+  <div class="big" lang="ar">${a.ar}</div><h2 style="text-align:center;margin:0">${a.lat}</h2><p style="text-align:center;margin-top:6px">${a.arti}</p>
+  <div style="display:flex;justify-content:center;margin:14px 0"><button class="btn${h?"":" ghost"}" id="hafBtn" onclick="toggleHafal(${i})">${ic("check")} <span id="hafTxt">${h?"Sudah dihafal":"Tandai sudah hafal"}</span></button></div>
+  <div class="actions" style="justify-content:center">${favBtn("a:"+i)}${cpBtn("a",i)}${shBtn("a",i)}</div>
+  <div class="nav"><button class="btn ghost sm" onclick="openAsma(${pv})">${ic("left")} ${ASMA[pv].lat}</button><button class="btn ghost sm" onclick="openAsma(${nx})">${ASMA[nx].lat} ${ic("right")}</button></div>`);
+}
+function toggleHafal(i){
+  const n=ASMA[i].n,h=S.hafal.includes(n);S.hafal=h?S.hafal.filter(x=>x!==n):[...S.hafal,n];store.set("ti2_hafal",S.hafal);
+  const b=$("hafBtn");if(b){b.classList.toggle("ghost",h);$("hafTxt").textContent=h?"Tandai sudah hafal":"Sudah dihafal"}
+  if(!h&&S.hafal.length===99)toast("MasyaAllah, 99 nama sudah dihafal");else toast(h?"Tanda hafal dihapus":"Ditandai hafal");
+  if($("aGrid")){$("aGrid").innerHTML=aGrid();$("aProg").innerHTML=aProg()}
+}
+
+/* ===== MOTIVASI & RENUNGAN ===== */
+const MTAGS=["Semua",...new Set(MOTIVASI.map(m=>m.tag))];
+const rCard=i=>{const r=RENUNGAN[i];return `<article class="card item"><span class="badge gold" style="align-self:flex-start">Renungan</span><h4>${r.t}</h4><p class="d">${r.body}</p><div class="intisari" style="margin:14px 0 0"><div class="arabic" lang="ar" style="font-size:1.6rem;margin:0 0 6px">${r.ar}</div><div style="font-family:var(--f-body);font-size:.82rem">${r.arti}</div><div class="src">${r.ref}</div></div><div class="actions">${favBtn("r:"+i)}${cpBtn("r",i)}${shBtn("r",i)}</div></article>`};
+const mCard=i=>{const m=MOTIVASI[i];return `<article class="mcard item"><div><span class="badge">${m.tag}</span></div><q>${m.q}</q><div class="actions" style="padding-top:0">${favBtn("m:"+i)}${cpBtn("m",i)}${shBtn("m",i)}</div></article>`};
+function mBody(){
+  if(V.mTab==="renungan")return `<div class="list">${RENUNGAN.map((r,i)=>rCard(i)).join("")}</div>`;
+  const rows=MOTIVASI.map((m,i)=>i).filter(i=>V.mTag==="Semua"||MOTIVASI[i].tag===V.mTag);
+  return `<div class="chips">${chipsHtml(MTAGS,V.mTag,"setMTag")}</div><div class="list">${rows.map(mCard).join("")}</div>`;
+}
+function pageMotivasi(){return ptitle("Motivasi","Renungan dari Al-Qur'an dan kata penyemangat untuk hari yang berat.")+tabsHtml([["renungan","Renungan"],["kata","Kata Motivasi"]],V.mTab,"setMTab")+`<div id="mBody" style="display:flex;flex-direction:column;gap:14px">${mBody()}</div>`}
+function setMTab(k){V.mTab=k;renderPage("motivasi")}
+function setMTag(i){V.mTag=MTAGS[i];$("mBody").innerHTML=mBody();refreshFav()}
+
+/* ===== TERSIMPAN ===== */
+function pageSimpan(){
+  const by=p=>S.favs.filter(f=>f.startsWith(p+":")).map(f=>+f.slice(2));
+  const tabs=[["k","Kajian"],["d","Doa"],["a","Asmaul Husna"],["q","Kutipan"]];
+  let body="";
+  if(V.sTab==="k")body=by("k").map(kCard).join("");
+  else if(V.sTab==="d")body=by("d").map(dCard).join("");
+  else if(V.sTab==="a")body=by("a").map(i=>{const a=ASMA[i];return `<article class="card item asma-hero"><span class="badge gold" style="align-self:center">Nama ke-${a.n}</span><div class="ar" lang="ar">${a.ar}</div><b>${a.lat}</b><p class="d">${a.arti}</p><div class="actions" style="justify-content:center">${favBtn("a:"+i)}${cpBtn("a",i)}</div></article>`}).join("");
+  else body=by("r").map(rCard).join("")+by("m").map(mCard).join("");
+  return ptitle("Tersimpan","Semua yang kamu simpan ada di sini, tersimpan di perangkat ini.")+tabsHtml(tabs,V.sTab,"setSTab")+`<div class="list">${body||empty("Belum ada yang disimpan di bagian ini. Ketuk Simpan pada kajian, doa, atau kutipan yang ingin dibaca lagi.")}</div>`;
+}
+function setSTab(k){V.sTab=k;renderPage("simpan")}
+
+/* ===== PENGATURAN ===== */
+function pageSetelan(){
+  const seg=(items,cur,fn)=>`<div class="seg">${items.map(([k,l])=>`<button aria-pressed="${k===cur}" onclick="${fn}('${k}')">${l}</button>`).join("")}</div>`;
+  return ptitle("Pengaturan","Tampilan dan data aplikasi.")+`<div class="card">
+  <div class="srow"><div><strong>Tema</strong><p>Otomatis mengikuti perangkat.</p></div>${seg([["system","Otomatis"],["light","Terang"],["dark","Gelap"]],S.theme,"setTheme")}</div>
+  <div class="srow"><div><strong>Ukuran huruf Arab</strong><p>Berlaku pada doa dan dzikir.</p></div>${seg([["s","Kecil"],["m","Sedang"],["l","Besar"]],S.ar,"setAr")}</div>
+  <div class="srow"><div><strong>Tampilkan teks latin</strong><p>Bantu membaca doa dan dzikir.</p></div><button class="switch" role="switch" aria-checked="${S.latin}" aria-label="Tampilkan teks latin" onclick="toggleLatin()"><span></span></button></div>
+  <div class="srow"><div><strong>Reset dzikir hari ini</strong><p>Hitungan juga direset otomatis tiap hari.</p></div><button class="act" onclick="twoStep(this,resetDz)">Reset</button></div>
+  <div class="srow"><div><strong>Reset hafalan Asmaul Husna</strong><p>${S.hafal.length} nama ditandai hafal.</p></div><button class="act" onclick="twoStep(this,resetHafal)">Reset</button></div>
+  <div class="srow"><div><strong>Hapus semua simpanan</strong><p>${S.favs.length} item tersimpan.</p></div><button class="act" onclick="twoStep(this,clearFavs)">Hapus</button></div>
+  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.0</span></div>
+  </div>
+  <p class="muted" style="text-align:center">Data tersimpan di peramban perangkat ini dan tidak dikirim ke mana pun.</p>`;
+}
+
+const PAGES={home:pageHome,kajian:pageKajian,doa:pageDoa,dzikir:()=>{const h=pageDzikir();setTimeout(initDz,0);return h},asma:pageAsma,motivasi:pageMotivasi,simpan:pageSimpan,setelan:pageSetelan};
+
+/* ===== INIT ===== */
+$("dock").innerHTML=DOCK.map(d=>`<button data-p="${d[0]}" onclick="go('${d[0]}')" aria-current="false">${ic(d[1])}<span>${d[2]}</span></button>`).join("");
+$("btnSaved").innerHTML=ic("bookmark");$("btnSet").innerHTML=ic("gear");
+applyTheme();applyAr();go("home");
+
