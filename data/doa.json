@@ -1,0 +1,314 @@
+[
+ {
+  "cat": "Harian",
+  "title": "Bangun Tidur",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+  "lat": "Alhamdu lillahilladzi ahyana ba'da ma amatana wa ilaihin nusyur.",
+  "arti": "Segala puji bagi Allah yang telah menghidupkan kami setelah mematikan kami, dan kepada-Nya kami dibangkitkan.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Harian",
+  "title": "Sebelum Tidur",
+  "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  "lat": "Bismika Allahumma amutu wa ahya.",
+  "arti": "Dengan nama-Mu ya Allah, aku mati dan aku hidup.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Harian",
+  "title": "Masuk Kamar Mandi",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+  "lat": "Allahumma inni a'udzu bika minal khubutsi wal khaba'its.",
+  "arti": "Ya Allah, aku berlindung kepada-Mu dari godaan setan laki-laki dan perempuan.",
+  "src": "HR. Bukhari dan Muslim"
+ },
+ {
+  "cat": "Harian",
+  "title": "Keluar Kamar Mandi",
+  "ar": "غُفْرَانَكَ",
+  "lat": "Ghufranaka.",
+  "arti": "Aku memohon ampunan-Mu.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Harian",
+  "title": "Memakai Pakaian",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+  "lat": "Alhamdu lillahilladzi kasani hadza wa razaqanihi min ghairi haulin minni wa la quwwah.",
+  "arti": "Segala puji bagi Allah yang memberiku pakaian ini dan merezekikannya kepadaku tanpa daya dan kekuatan dariku.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Harian",
+  "title": "Bercermin",
+  "ar": "اللَّهُمَّ أَنْتَ حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي",
+  "lat": "Allahumma anta hassanta khalqi fahassin khuluqi.",
+  "arti": "Ya Allah, Engkau telah memperbagus rupaku, maka perbaguslah akhlakku.",
+  "src": "HR. Ahmad"
+ },
+ {
+  "cat": "Harian",
+  "title": "Masuk Rumah",
+  "ar": "بِسْمِ اللَّهِ وَلَجْنَا وَبِسْمِ اللَّهِ خَرَجْنَا وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+  "lat": "Bismillahi walajna wa bismillahi kharajna wa 'ala rabbina tawakkalna.",
+  "arti": "Dengan nama Allah kami masuk, dengan nama Allah kami keluar, dan kepada Tuhan kami bertawakal.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Harian",
+  "title": "Keluar Rumah",
+  "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "lat": "Bismillahi tawakkaltu 'alallahi la haula wa la quwwata illa billah.",
+  "arti": "Dengan nama Allah, aku bertawakal kepada Allah. Tiada daya dan kekuatan kecuali dengan pertolongan Allah.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
+ },
+ {
+  "cat": "Makan & Minum",
+  "title": "Sebelum Makan",
+  "ar": "اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+  "lat": "Allahumma barik lana fima razaqtana wa qina 'adzaban nar.",
+  "arti": "Ya Allah, berkahilah rezeki yang Engkau berikan kepada kami dan peliharalah kami dari azab neraka.",
+  "src": "Doa yang masyhur"
+ },
+ {
+  "cat": "Makan & Minum",
+  "title": "Lupa Membaca Doa Makan",
+  "ar": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+  "lat": "Bismillahi awwalahu wa akhirah.",
+  "arti": "Dengan nama Allah di awal dan di akhirnya.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
+ },
+ {
+  "cat": "Makan & Minum",
+  "title": "Sesudah Makan",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ",
+  "lat": "Alhamdu lillahilladzi ath'amana wa saqana wa ja'alana muslimin.",
+  "arti": "Segala puji bagi Allah yang telah memberi kami makan dan minum serta menjadikan kami muslim.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
+ },
+ {
+  "cat": "Makan & Minum",
+  "title": "Berbuka Puasa",
+  "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+  "lat": "Dzahabazh zhama'u wabtallatil 'uruqu wa tsabatal ajru insya Allah.",
+  "arti": "Telah hilang dahaga, urat-urat telah basah, dan pahala telah tetap, insya Allah.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Makan & Minum",
+  "title": "Mendoakan Tuan Rumah",
+  "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+  "lat": "Allahumma barik lahum fima razaqtahum waghfir lahum warhamhum.",
+  "arti": "Ya Allah, berkahilah rezeki mereka, ampunilah dan rahmatilah mereka.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Perjalanan",
+  "title": "Naik Kendaraan",
+  "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+  "lat": "Subhanalladzi sakhkhara lana hadza wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun.",
+  "arti": "Maha Suci Allah yang menundukkan kendaraan ini bagi kami, padahal kami tidak mampu menguasainya, dan kepada Tuhan kamilah kami kembali.",
+  "src": "QS. Az-Zukhruf: 13-14"
+ },
+ {
+  "cat": "Perjalanan",
+  "title": "Singgah di Tempat Baru",
+  "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+  "lat": "A'udzu bikalimatillahit tammati min syarri ma khalaq.",
+  "arti": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk-Nya.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Setelah Wudhu",
+  "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+  "lat": "Asyhadu al la ilaha illallah wahdahu la syarika lah, wa asyhadu anna Muhammadan 'abduhu wa rasuluh.",
+  "arti": "Aku bersaksi tiada tuhan selain Allah semata, tiada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Masuk Masjid",
+  "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+  "lat": "Allahummaftah li abwaba rahmatik.",
+  "arti": "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Keluar Masjid",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+  "lat": "Allahumma inni as'aluka min fadhlik.",
+  "arti": "Ya Allah, aku memohon kepada-Mu sebagian dari karunia-Mu.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Setelah Azan",
+  "ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+  "lat": "Allahumma rabba hadzihid da'watit tammah, wash shalatil qa'imah, ati Muhammadanil wasilata wal fadhilah, wab'atshu maqamam mahmudanilladzi wa'adtah.",
+  "arti": "Ya Allah, Tuhan seruan yang sempurna ini dan salat yang akan didirikan, berikanlah kepada Muhammad wasilah dan keutamaan, dan bangkitkanlah ia ke tempat terpuji yang telah Engkau janjikan.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Sujud",
+  "ar": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+  "lat": "Subhana rabbiyal a'la.",
+  "arti": "Maha Suci Tuhanku Yang Maha Tinggi.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Malam Lailatul Qadar",
+  "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+  "lat": "Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'anni.",
+  "arti": "Ya Allah, sesungguhnya Engkau Maha Pemaaf dan menyukai maaf, maka maafkanlah aku.",
+  "src": "HR. Tirmidzi"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Kebaikan Dunia Akhirat",
+  "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+  "lat": "Rabbana atina fid dunya hasanah, wa fil akhirati hasanah, wa qina 'adzaban nar.",
+  "arti": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, serta lindungilah kami dari azab neraka.",
+  "src": "QS. Al-Baqarah: 201"
+ },
+ {
+  "cat": "Keluarga",
+  "title": "Untuk Orang Tua",
+  "ar": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+  "lat": "Rabbighfir li wa liwalidayya warhamhuma kama rabbayani shaghira.",
+  "arti": "Ya Tuhanku, ampunilah aku dan kedua orang tuaku, sayangilah mereka sebagaimana mereka mendidikku sewaktu kecil.",
+  "src": "QS. Al-Isra: 24"
+ },
+ {
+  "cat": "Keluarga",
+  "title": "Keluarga Sakinah",
+  "ar": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+  "lat": "Rabbana hab lana min azwajina wa dzurriyyatina qurrata a'yunin waj'alna lil muttaqina imama.",
+  "arti": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan yang menyenangkan hati kami, dan jadikanlah kami pemimpin bagi orang-orang bertakwa.",
+  "src": "QS. Al-Furqan: 74"
+ },
+ {
+  "cat": "Keluarga",
+  "title": "Keturunan yang Baik",
+  "ar": "رَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ",
+  "lat": "Rabbi hab li min ladunka dzurriyyatan thayyibah, innaka sami'ud du'a.",
+  "arti": "Ya Tuhanku, berilah aku dari sisi-Mu keturunan yang baik. Sesungguhnya Engkau Maha Mendengar doa.",
+  "src": "QS. Ali Imran: 38"
+ },
+ {
+  "cat": "Keluarga",
+  "title": "Ampunan untuk Sesama Mukmin",
+  "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ",
+  "lat": "Rabbanaghfir lana wa li ikhwaninalladzina sabaquna bil iman.",
+  "arti": "Ya Tuhan kami, ampunilah kami dan saudara-saudara kami yang telah mendahului kami dalam keimanan.",
+  "src": "QS. Al-Hasyr: 10"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Kelapangan Hati",
+  "ar": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي",
+  "lat": "Rabbisyrah li shadri wa yassir li amri.",
+  "arti": "Ya Tuhanku, lapangkanlah dadaku dan mudahkanlah urusanku.",
+  "src": "QS. Thaha: 25-26"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Terhindar dari Gelisah",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
+  "lat": "Allahumma inni a'udzu bika minal hammi wal hazan.",
+  "arti": "Ya Allah, aku berlindung kepada-Mu dari rasa cemas dan sedih.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Hati yang Teguh",
+  "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+  "lat": "Ya muqallibal qulub, tsabbit qalbi 'ala dinik.",
+  "arti": "Wahai Yang Membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu.",
+  "src": "HR. Tirmidzi"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Doa Nabi Yunus",
+  "ar": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+  "lat": "La ilaha illa anta subhanaka inni kuntu minazh zhalimin.",
+  "arti": "Tiada tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang-orang yang zalim.",
+  "src": "QS. Al-Anbiya: 87"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Memohon Ampun",
+  "ar": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+  "lat": "Rabbana zhalamna anfusana wa il lam taghfir lana wa tarhamna lanakunanna minal khasirin.",
+  "arti": "Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan merahmati kami, pastilah kami termasuk orang-orang yang rugi.",
+  "src": "QS. Al-A'raf: 23"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Dijaga dari Penyimpangan Hati",
+  "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+  "lat": "Rabbana la tuzigh qulubana ba'da idz hadaitana wa hab lana min ladunka rahmah, innaka antal wahhab.",
+  "arti": "Ya Tuhan kami, janganlah Engkau condongkan hati kami setelah Engkau beri petunjuk, dan anugerahkanlah rahmat dari sisi-Mu. Sungguh Engkaulah Maha Pemberi.",
+  "src": "QS. Ali Imran: 8"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Perlindungan Pagi dan Petang",
+  "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "lat": "Bismillahilladzi la yadhurru ma'asmihi syai'un fil ardhi wa la fis sama', wa huwas sami'ul 'alim.",
+  "arti": "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun di bumi dan di langit yang dapat membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Memohon Kesehatan",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+  "lat": "Allahumma inni as'alukal 'afiyata fid dunya wal akhirah.",
+  "arti": "Ya Allah, aku memohon kepada-Mu keselamatan di dunia dan di akhirat.",
+  "src": "HR. Ibnu Majah"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Mendoakan Orang Sakit",
+  "ar": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ وَاشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
+  "lat": "Adzhibil ba'sa rabban nas, wasyfi antasy syafi, la syifa'a illa syifa'uk, syifa'an la yughadiru saqama.",
+  "arti": "Hilangkanlah penyakit ini, wahai Tuhan manusia, sembuhkanlah, Engkaulah Maha Penyembuh, tiada kesembuhan selain kesembuhan dari-Mu, kesembuhan yang tidak menyisakan penyakit.",
+  "src": "HR. Bukhari dan Muslim"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Menambah Ilmu",
+  "ar": "رَبِّ زِدْنِي عِلْمًا وَارْزُقْنِي فَهْمًا",
+  "lat": "Rabbi zidni 'ilma, warzuqni fahma.",
+  "arti": "Ya Tuhanku, tambahkanlah ilmu kepadaku dan berilah aku pemahaman.",
+  "src": "QS. Thaha: 114"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Ilmu yang Bermanfaat",
+  "ar": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا",
+  "lat": "Allahummanfa'ni bima 'allamtani wa 'allimni ma yanfa'uni wa zidni 'ilma.",
+  "arti": "Ya Allah, berilah aku manfaat dengan apa yang Engkau ajarkan, ajarkanlah aku apa yang bermanfaat bagiku, dan tambahkanlah ilmuku.",
+  "src": "HR. Tirmidzi dan Ibnu Majah"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Rezeki Halal",
+  "ar": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+  "lat": "Allahummakfini bihalalika 'an haramik, wa aghnini bifadhlika 'amman siwak.",
+  "arti": "Ya Allah, cukupkanlah aku dengan yang halal dari yang haram, dan kayakanlah aku dengan karunia-Mu dari selain-Mu.",
+  "src": "HR. Tirmidzi"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Setelah Salat Subuh",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+  "lat": "Allahumma inni as'aluka 'ilman nafi'a, wa rizqan thayyiba, wa 'amalan mutaqabbala.",
+  "arti": "Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima.",
+  "src": "HR. Ibnu Majah"
+ }
+]
