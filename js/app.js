@@ -108,7 +108,7 @@ const streakNow=()=>{const t=dkey(),y=dkey(new Date(Date.now()-864e5));return(S.
 /* ===== SHEET ===== */
 function openSheet(h){
   $("panel").innerHTML=h;$("sheet").hidden=false;document.body.style.overflow="hidden";$("panel").scrollTop=0;refreshFav();
-  const c=$("panel").querySelector("[data-close]");if(c)c.focus();
+  $("panel").setAttribute("tabindex","-1");$("panel").focus({preventScroll:true});
 }
 function closeSheet(){$("sheet").hidden=true;document.body.style.overflow=""}
 const closeBtn=`<button class="ibtn" data-close onclick="closeSheet()" aria-label="Tutup">${ic("close")}</button>`;
@@ -139,8 +139,9 @@ function pageHome(){
   const date=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),hj=hijri();
   const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
   return `<div class="hero">
-    <div class="meta"><span class="pill">${date}</span>${hj?`<span class="pill">${hj}</span>`:""}</div>
-    <h1>${g}. <em>Luangkan 5 menit</em> untuk mendekat kepada Allah.</h1>
+    <div class="hdate"><span>${date}</span>${hj?`<span class="hj">${hj}</span>`:""}</div>
+    <p class="hello">${g}</p>
+    <h1>Luangkan 5 menit untuk mendekat kepada Allah.</h1>
     <p class="sub">Belajar sedikit setiap hari. Semoga ilmu yang sederhana menjadi jalan menuju perubahan yang besar.</p>
     <button class="btn light" onclick="openKajian(${ki})">${ic("book")} Baca kajian hari ini</button>
     <div class="ayah"><div class="ar" lang="ar">${r.ar}</div><small>${r.arti} (${r.ref})</small></div>
@@ -291,7 +292,7 @@ function pageSetelan(){
   <div class="srow"><div><strong>Reset dzikir hari ini</strong><p>Hitungan juga direset otomatis tiap hari.</p></div><button class="act" onclick="twoStep(this,resetDz)">Reset</button></div>
   <div class="srow"><div><strong>Reset hafalan Asmaul Husna</strong><p>${S.hafal.length} nama ditandai hafal.</p></div><button class="act" onclick="twoStep(this,resetHafal)">Reset</button></div>
   <div class="srow"><div><strong>Hapus semua simpanan</strong><p>${S.favs.length} item tersimpan.</p></div><button class="act" onclick="twoStep(this,clearFavs)">Hapus</button></div>
-  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.0</span></div>
+  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.2</span></div>
   </div>
   <p class="muted" style="text-align:center">Data tersimpan di peramban perangkat ini dan tidak dikirim ke mana pun.</p>`;
 }
