@@ -24,6 +24,18 @@
     motivasi: ["q", "tag"]
   };
 
+  /* Bersihkan service worker lama (jika pernah terpasang) agar tampilan terbaru selalu tampil. */
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (rs) {
+      rs.forEach(function (r) { r.unregister(); });
+    }).catch(function () {});
+    if (window.caches) {
+      caches.keys().then(function (ks) {
+        ks.filter(function (k) { return k.indexOf("tamanilmu") === 0; }).forEach(function (k) { caches.delete(k); });
+      }).catch(function () {});
+    }
+  }
+
   function showError(msg) {
     var el = document.getElementById("p-home");
     if (!el) return;
