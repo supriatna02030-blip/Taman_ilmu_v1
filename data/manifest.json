@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19.1",
+ "version": "2026-12-24.1",
  "kajian": ["data/kajian.json", "data/kajian-2.json"],
  "doa": ["data/doa.json", "data/doa-2.json"],
  "dzikir": ["data/dzikir.json", "data/dzikir-2.json"],
