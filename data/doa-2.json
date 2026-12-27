@@ -1,386 +1,370 @@
 [
  {
-  "title": "Meluruskan Niat Sebelum Bekerja",
-  "cat": "Niat",
-  "p": [
-   "Pekerjaan yang sama bisa bernilai biasa saja atau bernilai ibadah, tergantung niatnya. Bekerja untuk menafkahi keluarga dengan niat taat kepada Allah akan menjadi amal yang berpahala.",
-   "Luruskan niat setiap pagi, sebelum berangkat. Cukup dengan hati: aku bekerja karena Allah, untuk menjaga diri dan keluargaku dari meminta-minta.",
-   "Niat yang lurus membuat lelah terasa lebih ringan, karena kita tahu ke mana capaian itu bermuara."
-  ],
-  "q": "Niat yang baik mengubah rutinitas menjadi ibadah.",
-  "a": "Sebelum mulai bekerja hari ini, ucapkan bismillah dan niatkan pekerjaanmu karena Allah.",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Harian",
+  "title": "Memakai Pakaian Baru",
+  "ar": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ خَيْرَهُ وَخَيْرَ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+  "lat": "Allahumma lakal hamdu anta kasautanihi, as'aluka khairahu wa khaira ma shuni'a lahu, wa a'udzu bika min syarrihi wa syarri ma shuni'a lahu.",
+  "arti": "Ya Allah, bagi-Mu segala puji, Engkau yang memakaikan pakaian ini kepadaku. Aku memohon kebaikannya dan kebaikan tujuan pembuatannya, dan aku berlindung kepada-Mu dari keburukannya dan keburukan tujuan pembuatannya.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
  },
  {
-  "title": "Menjaga Pagi dan Petang dengan Dzikir",
-  "cat": "Dzikir",
-  "p": [
-   "Pagi dan petang adalah dua pintu hari. Allah memerintahkan kita memperbanyak dzikir dan bertasbih pada dua waktu itu.",
-   "Tidak harus panjang. Mulailah dengan beberapa kalimat yang kamu hafal, lalu tambah pelan-pelan seiring waktu.",
-   "Dzikir di dua waktu ini seperti memasang pagar di awal dan akhir hari, supaya hati tetap terjaga."
-  ],
-  "q": "Awali hari dengan mengingat Allah, tutup hari dengan mengingat-Nya juga.",
-  "a": "Buka menu Dzikir, lalu selesaikan satu dzikir pagi atau petang hari ini.",
-  "ref": "QS. Al-Ahzab: 41-42"
+  "cat": "Harian",
+  "title": "Ketika Bersin",
+  "ar": "الْحَمْدُ لِلَّهِ",
+  "lat": "Alhamdulillah.",
+  "arti": "Segala puji bagi Allah.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Dua Rakaat Dhuha, Sedekah untuk Seluruh Tubuh",
-  "cat": "Salat",
-  "p": [
-   "Setiap pagi, ada kewajiban bersyukur atas setiap sendi dan anggota tubuh kita. Rasulullah menyebutkan bahwa dua rakaat dhuha sudah mencukupi semua itu.",
-   "Dhuha dikerjakan setelah matahari naik hingga menjelang zuhur. Dua rakaat sudah cukup, bisa ditambah jika mampu.",
-   "Di tengah kesibukan, dhuha adalah jeda pendek untuk berterima kasih kepada Allah atas tubuh yang masih kuat bergerak."
-  ],
-  "q": "Dua rakaat singkat, tetapi maknanya syukur atas seluruh anggota tubuh.",
-  "a": "Cari waktu singkat pada pagi atau menjelang siang untuk salat dhuha dua rakaat.",
-  "ref": "HR. Muslim"
+  "cat": "Harian",
+  "title": "Mendoakan Orang yang Bersin",
+  "ar": "يَرْحَمُكَ اللَّهُ",
+  "lat": "Yarhamukallah.",
+  "arti": "Semoga Allah merahmatimu. Diucapkan kepada orang yang bersin lalu mengucap alhamdulillah.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Keutamaan Salat Berjamaah",
-  "cat": "Salat",
-  "p": [
-   "Salat berjamaah lebih utama dua puluh tujuh derajat dibanding salat sendirian. Angka itu mengingatkan bahwa kebersamaan dalam ibadah punya nilai besar.",
-   "Berjamaah juga menjaga kita tetap terhubung dengan masjid dan sesama muslim. Ada yang saling menyapa, saling menanyakan kabar.",
-   "Jika belum terbiasa, mulailah dengan satu waktu salat yang paling mungkin dijaga, misalnya Magrib atau Isya."
-  ],
-  "q": "Langkah menuju masjid adalah langkah yang dicatat.",
-  "a": "Pilih satu waktu salat untuk berjamaah di masjid atau di rumah bersama keluarga.",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Harian",
+  "title": "Menjawab Doa Orang yang Mendoakan Bersin",
+  "ar": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+  "lat": "Yahdikumullahu wa yushlihu balakum.",
+  "arti": "Semoga Allah memberi kalian petunjuk dan memperbaiki keadaan kalian.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Dua Belas Rakaat Rawatib",
-  "cat": "Salat",
-  "p": [
-   "Salat rawatib adalah salat sunah yang mengiringi salat fardu. Rasulullah menyebutkan bahwa siapa yang menjaga dua belas rakaat dalam sehari semalam, Allah bangunkan baginya rumah di surga.",
-   "Rinciannya: dua rakaat sebelum Subuh, empat sebelum Zuhur dan dua sesudahnya, dua sesudah Magrib, dan dua sesudah Isya.",
-   "Mulailah dari yang ringan. Rawatib Subuh dua rakaat saja sudah awal yang sangat baik."
-  ],
-  "q": "Sunah kecil yang dijaga lebih berharga daripada rencana besar yang ditinggalkan.",
-  "a": "Kerjakan dua rakaat rawatib setelah salat fardu berikutnya.",
-  "ref": "HR. Muslim"
+  "cat": "Harian",
+  "title": "Mengucapkan Terima Kasih",
+  "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+  "lat": "Jazakallahu khairan.",
+  "arti": "Semoga Allah membalasmu dengan kebaikan.",
+  "src": "HR. Tirmidzi"
  },
  {
-  "title": "Shalawat, Pintu Kasih Sayang Allah",
-  "cat": "Ibadah",
-  "p": [
-   "Bershalawat kepada Nabi Muhammad adalah ibadah yang ringan di lisan, tetapi besar balasannya. Satu shalawat dibalas Allah dengan sepuluh shalawat.",
-   "Shalawat juga cara kita menyambung rasa cinta kepada Nabi, yang telah menyampaikan petunjuk kepada kita.",
-   "Biasakan di waktu luang: saat menunggu, saat berjalan, atau saat menjelang tidur."
-  ],
-  "q": "Sekali bershalawat, Allah membalas sepuluh kali.",
-  "a": "Ucapkan Allahumma shalli 'ala Muhammad sebanyak yang kamu mampu hari ini.",
-  "ref": "HR. Muslim"
+  "cat": "Harian",
+  "title": "Penutup Majelis",
+  "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+  "lat": "Subhanakallahumma wa bihamdika, asyhadu an la ilaha illa anta, astaghfiruka wa atubu ilaik.",
+  "arti": "Maha Suci Engkau ya Allah dan dengan memuji-Mu. Aku bersaksi tiada tuhan selain Engkau. Aku memohon ampun dan bertaubat kepada-Mu.",
+  "src": "HR. Tirmidzi dan Abu Dawud"
  },
  {
-  "title": "Istighfar Membuka Pintu Rezeki",
-  "cat": "Taubat",
-  "p": [
-   "Allah mengajarkan melalui Nabi Nuh bahwa istighfar punya dampak yang luas: hujan yang turun, harta dan anak yang bertambah, kebun dan sungai yang mengalir.",
-   "Istighfar bukan hanya untuk dosa besar. Ia juga cara hati mengakui kekurangan dan kembali bersandar kepada Allah.",
-   "Jadikan istighfar sebagai teman di sela aktivitas, bukan hanya saat merasa bersalah."
-  ],
-  "q": "Memohon ampun bukan tanda lemah, tetapi tanda hati yang hidup.",
-  "a": "Ucapkan astaghfirullah 33 kali sebelum tidur malam ini.",
-  "ref": "QS. Nuh: 10-12"
+  "cat": "Harian",
+  "title": "Menahan Marah",
+  "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "lat": "A'udzu billahi minasy syaithanir rajim.",
+  "arti": "Aku berlindung kepada Allah dari setan yang terkutuk.",
+  "src": "HR. Bukhari dan Muslim"
  },
  {
-  "title": "Menjaga Pandangan, Menjaga Hati",
-  "cat": "Akhlak",
-  "p": [
-   "Mata adalah pintu menuju hati. Apa yang sering kita lihat akan memengaruhi pikiran dan perasaan kita.",
-   "Allah memerintahkan orang beriman menundukkan pandangan agar hati lebih bersih. Perintah ini adalah bentuk penjagaan, bukan pembatasan.",
-   "Di zaman layar, tantangan itu datang dari ponsel. Pilih tontonan yang menenangkan dan bermanfaat."
-  ],
-  "q": "Menjaga pandangan adalah cara menjaga ketenangan hati.",
-  "a": "Hari ini, lewati satu tontonan atau gambar yang tidak membawa manfaat.",
-  "ref": "QS. An-Nur: 30"
+  "cat": "Alam & Cuaca",
+  "title": "Melihat Hilal atau Bulan Baru",
+  "ar": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ رَبِّي وَرَبُّكَ اللَّهُ",
+  "lat": "Allahumma ahillahu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah.",
+  "arti": "Ya Allah, munculkanlah bulan itu atas kami dengan membawa keberkahan, keimanan, keselamatan, dan Islam. Tuhanku dan Tuhanmu (wahai bulan) adalah Allah.",
+  "src": "HR. Tirmidzi"
  },
  {
-  "title": "Menutup Aib Saudara",
-  "cat": "Akhlak",
-  "p": [
-   "Setiap orang punya kekurangan yang tidak ingin diketahui orang lain. Menjaga rahasia saudara kita adalah bentuk kasih sayang.",
-   "Rasulullah menyampaikan bahwa siapa yang menutupi aib seorang muslim, Allah akan menutupi aibnya di dunia dan akhirat.",
-   "Jika ada yang perlu dinasihati, lakukan dengan empat mata dan bahasa yang lembut, bukan di depan banyak orang."
-  ],
-  "q": "Yang menutupi aib orang lain, Allah menutupi aibnya.",
-  "a": "Saat mendengar aib seseorang, tahan diri dan jangan menyebarkannya.",
-  "ref": "HR. Muslim"
+  "cat": "Alam & Cuaca",
+  "title": "Ketika Hujan Turun",
+  "ar": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  "lat": "Allahumma shayyiban nafi'a.",
+  "arti": "Ya Allah, turunkanlah hujan yang bermanfaat.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Allah Menolong Selama Kita Menolong",
-  "cat": "Akhlak",
-  "p": [
-   "Menolong orang lain tidak selalu butuh harta. Tenaga, waktu, ilmu, dan perhatian juga bentuk pertolongan.",
-   "Rasulullah menjelaskan bahwa Allah akan menolong seorang hamba selama hamba itu menolong saudaranya.",
-   "Pertolongan kecil yang tulus sering menjadi sebab datangnya pertolongan besar di saat kita membutuhkan."
-  ],
-  "q": "Pertolongan yang kamu beri adalah tabungan pertolongan untukmu.",
-  "a": "Tawarkan bantuan kecil kepada satu orang di sekitarmu hari ini.",
-  "ref": "HR. Muslim"
+  "cat": "Alam & Cuaca",
+  "title": "Ketika Hujan Terlalu Deras",
+  "ar": "اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا",
+  "lat": "Allahumma hawalaina wa la 'alaina.",
+  "arti": "Ya Allah, turunkanlah hujan di sekitar kami, bukan menimpa kami.",
+  "src": "HR. Bukhari dan Muslim"
  },
  {
-  "title": "Memuliakan Tetangga",
-  "cat": "Akhlak",
-  "p": [
-   "Tetangga adalah orang pertama yang kita temui saat butuh bantuan. Karena itu Islam menekankan agar kita berbuat baik kepada mereka.",
-   "Rasulullah mengaitkan memuliakan tetangga dengan iman kepada Allah dan hari akhir.",
-   "Mulailah dari yang sederhana: menyapa, berbagi makanan, atau menjenguk saat ada yang sakit."
-  ],
-  "q": "Iman tampak dalam cara kita memperlakukan orang yang paling dekat.",
-  "a": "Sapa tetanggamu atau kirimkan sedikit makanan hari ini.",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Alam & Cuaca",
+  "title": "Ketika Angin Kencang",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا فِيهَا وَخَيْرَ مَا أُرْسِلَتْ بِهِ وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+  "lat": "Allahumma inni as'aluka khairaha wa khaira ma fiha wa khaira ma ursilat bih, wa a'udzu bika min syarriha wa syarri ma fiha wa syarri ma ursilat bih.",
+  "arti": "Ya Allah, aku memohon kebaikan angin ini, kebaikan yang ada di dalamnya, dan kebaikan yang dibawanya. Aku berlindung kepada-Mu dari keburukannya, keburukan yang ada di dalamnya, dan keburukan yang dibawanya.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Memuliakan Tamu",
-  "cat": "Akhlak",
-  "p": [
-   "Menyambut tamu dengan ramah adalah akhlak yang diajarkan Nabi. Rasulullah mengaitkannya dengan iman kepada Allah dan hari akhir.",
-   "Memuliakan tamu tidak harus dengan hidangan mewah. Wajah yang ramah dan sambutan yang hangat sudah sangat berarti.",
-   "Tamu datang membawa rezeki dan keberkahan bagi rumah yang menyambutnya dengan baik."
-  ],
-  "q": "Sambutan yang tulus lebih berharga daripada hidangan yang banyak.",
-  "a": "Saat ada tamu, sambut dengan senyum dan tawarkan minuman.",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Musibah & Ujian",
+  "title": "Ucapan Istirja saat Tertimpa Musibah",
+  "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+  "lat": "Inna lillahi wa inna ilaihi raji'un.",
+  "arti": "Sesungguhnya kami milik Allah dan kepada-Nya kami kembali.",
+  "src": "QS. Al-Baqarah: 156"
  },
  {
-  "title": "Senyum Itu Sedekah",
-  "cat": "Sedekah",
-  "p": [
-   "Tidak semua orang punya harta untuk disedekahkan, tetapi semua orang bisa tersenyum. Rasulullah menyebut senyum kepada saudara sebagai sedekah.",
-   "Senyum meringankan hati orang lain dan sering kali juga hati kita sendiri.",
-   "Mulailah dari rumah, dari orang yang paling sering kita temui tetapi jarang kita sapa dengan hangat."
-  ],
-  "q": "Senyum yang tulus adalah sedekah yang paling mudah.",
-  "a": "Berikan senyum tulus kepada tiga orang hari ini, mulai dari keluarga.",
-  "ref": "HR. Tirmidzi"
+  "cat": "Musibah & Ujian",
+  "title": "Doa Saat Tertimpa Musibah",
+  "ar": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+  "lat": "Allahumma'jurni fi mushibati wa akhlif li khairan minha.",
+  "arti": "Ya Allah, berilah aku pahala atas musibahku dan gantilah dengan yang lebih baik darinya.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Malu Sebagian dari Iman",
-  "cat": "Akhlak",
-  "p": [
-   "Rasa malu yang baik menjaga kita dari perbuatan yang tidak pantas. Ia membuat kita berpikir sebelum berucap dan bertindak.",
-   "Rasulullah menyebut malu sebagai bagian dari iman. Malu kepada Allah berarti tidak ingin bermaksiat sementara Dia melihat kita.",
-   "Rasa malu bukan sifat lemah. Ia adalah penjaga kehormatan diri."
-  ],
-  "q": "Malu yang benar menjaga kita dari hal-hal yang merendahkan diri.",
-  "a": "Sebelum mengambil keputusan, tanyakan: apakah aku malu jika Allah melihat ini?",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Musibah & Ujian",
+  "title": "Doa Nabi Ayyub saat Sakit",
+  "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+  "lat": "Anni massaniyadh dhurru wa anta arhamur rahimin.",
+  "arti": "Sungguh aku telah ditimpa penyakit, dan Engkau Tuhan Yang Maha Penyayang di antara semua penyayang.",
+  "src": "QS. Al-Anbiya: 83"
  },
  {
-  "title": "Jangan Marah",
-  "cat": "Akhlak",
-  "p": [
-   "Seorang sahabat meminta nasihat kepada Rasulullah, dan beliau menjawab: jangan marah. Pesan itu diulang beberapa kali.",
-   "Marah yang tidak terkendali sering berujung pada penyesalan. Kata-kata yang terucap tidak bisa ditarik kembali.",
-   "Saat marah, ubah posisi, ambil wudu, atau diam sejenak. Biarkan emosi turun sebelum bertindak."
-  ],
-  "q": "Orang kuat bukan yang menang berkelahi, tetapi yang mampu menahan diri saat marah.",
-  "a": "Saat emosi naik, tarik napas dalam dan ucapkan a'udzu billahi minasy syaithanir rajim.",
-  "ref": "HR. Bukhari"
+  "cat": "Musibah & Ujian",
+  "title": "Doa Saat Kesusahan",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+  "lat": "La ilaha illallahul 'azhimul halim, la ilaha illallahu rabbul 'arsyil 'azhim, la ilaha illallahu rabbus samawati wa rabbul ardhi wa rabbul 'arsyil karim.",
+  "arti": "Tiada tuhan selain Allah Yang Maha Agung lagi Maha Penyantun. Tiada tuhan selain Allah, Tuhan Arsy yang agung. Tiada tuhan selain Allah, Tuhan langit, Tuhan bumi, dan Tuhan Arsy yang mulia.",
+  "src": "HR. Bukhari dan Muslim"
  },
  {
-  "title": "Bersuci Separuh dari Iman",
-  "cat": "Ibadah",
-  "p": [
-   "Bersuci adalah gerbang ibadah. Salat, membaca Al-Qur'an, dan banyak amal lain membutuhkan kesucian badan dan tempat.",
-   "Kebersihan juga menjaga kesehatan dan kenyamanan orang di sekitar kita.",
-   "Biasakan menjaga wudu sepanjang hari. Bukan hanya untuk salat, tetapi juga untuk menenangkan hati."
-  ],
-  "q": "Badan yang bersih membantu hati lebih siap beribadah.",
-  "a": "Jaga wudu hari ini dan rapikan tempat salatmu.",
-  "ref": "HR. Muslim"
+  "cat": "Musibah & Ujian",
+  "title": "Berharap Rahmat dan Tidak Diserahkan kepada Diri Sendiri",
+  "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ",
+  "lat": "Allahumma rahmataka arju fala takilni ila nafsi tharfata 'ainin, wa ashlih li sya'ni kullahu, la ilaha illa anta.",
+  "arti": "Ya Allah, rahmat-Mu yang aku harapkan, maka jangan serahkan aku kepada diriku sendiri sekejap mata pun, perbaikilah seluruh urusanku. Tiada tuhan selain Engkau.",
+  "src": "HR. Abu Dawud"
  },
  {
-  "title": "Sabar Saat Kehilangan",
-  "cat": "Sabar",
-  "p": [
-   "Kehilangan orang yang dicintai, pekerjaan, atau harta adalah ujian yang berat. Allah menyebut bahwa Dia akan menguji kita dengan rasa takut, lapar, dan kekurangan.",
-   "Allah memberi kabar gembira bagi orang yang sabar, yaitu mereka yang berkata: kami milik Allah, dan kepada-Nya kami kembali.",
-   "Kalimat itu bukan menutup duka, tetapi menenangkan jiwa bahwa semua milik Allah dan akan kembali kepada-Nya."
-  ],
-  "q": "Kita memiliki semuanya sementara, dan Allah yang memiliki selamanya.",
-  "a": "Saat kehilangan sesuatu, ucapkan inna lillahi wa inna ilaihi raji'un dan doakan yang terbaik.",
-  "ref": "QS. Al-Baqarah: 155-156"
+  "cat": "Musibah & Ujian",
+  "title": "Memohon Pertolongan dengan Rahmat-Nya",
+  "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
+  "lat": "Ya Hayyu ya Qayyum, birahmatika astaghits.",
+  "arti": "Wahai Yang Maha Hidup, wahai Yang Maha Mengurus makhluk-Nya, dengan rahmat-Mu aku memohon pertolongan.",
+  "src": "HR. Tirmidzi"
  },
  {
-  "title": "Berkah di Waktu Pagi",
-  "cat": "Rezeki",
-  "p": [
-   "Rasulullah mendoakan umatnya agar diberkahi pada waktu paginya. Pagi hari adalah waktu yang dipenuhi semangat dan kejernihan pikiran.",
-   "Memulai hari lebih awal memberi ruang untuk salat Subuh, dzikir, dan merencanakan hari dengan tenang.",
-   "Keberkahan bukan hanya soal jumlah, tetapi soal manfaat dan ketenangan dalam rezeki yang kita dapat."
-  ],
-  "q": "Pagi yang diawali dengan Allah membawa hari yang lebih ringan.",
-  "a": "Bangun sedikit lebih awal besok dan gunakan sepuluh menit pertama untuk dzikir.",
-  "ref": "HR. Abu Dawud dan Tirmidzi"
+  "cat": "Musibah & Ujian",
+  "title": "Memohon Kemudahan",
+  "ar": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+  "lat": "Allahumma la sahla illa ma ja'altahu sahla, wa anta taj'alul hazna idza syi'ta sahla.",
+  "arti": "Ya Allah, tidak ada yang mudah kecuali yang Engkau mudahkan, dan Engkau menjadikan yang sulit menjadi mudah jika Engkau menghendaki.",
+  "src": "HR. Ibnu Hibban"
  },
  {
-  "title": "Menuntut Ilmu, Jalan Menuju Surga",
-  "cat": "Ilmu",
-  "p": [
-   "Rasulullah bersabda bahwa siapa yang menempuh jalan untuk mencari ilmu, Allah akan memudahkan baginya jalan menuju surga.",
-   "Ilmu tidak hanya di bangku sekolah. Mendengar kajian, membaca buku, dan bertanya kepada yang lebih paham juga bagian dari menuntut ilmu.",
-   "Mulai dari yang paling dibutuhkan: cara salat yang benar, akidah, dan akhlak."
-  ],
-  "q": "Setiap langkah mencari ilmu dimudahkan oleh Allah.",
-  "a": "Catat satu pertanyaan agama yang selama ini mengganjal, lalu cari jawabannya dari sumber yang tepercaya.",
-  "ref": "HR. Muslim"
+  "cat": "Musibah & Ujian",
+  "title": "Memohon Kesabaran dan Keteguhan",
+  "ar": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+  "lat": "Rabbana afrigh 'alaina shabran wa tsabbit aqdamana wanshurna 'alal qaumil kafirin.",
+  "arti": "Ya Tuhan kami, limpahkanlah kesabaran kepada kami, teguhkanlah langkah kami, dan tolonglah kami menghadapi orang-orang kafir.",
+  "src": "QS. Al-Baqarah: 250"
  },
  {
-  "title": "Tiga Amal yang Tidak Terputus",
-  "cat": "Sedekah",
-  "p": [
-   "Ketika seseorang meninggal, amalnya terputus kecuali tiga hal: sedekah jariyah, ilmu yang bermanfaat, dan anak saleh yang mendoakannya.",
-   "Sedekah jariyah bisa berupa wakaf, sumur, atau sarana ibadah. Ilmu yang bermanfaat bisa berupa pelajaran yang kita ajarkan kepada orang lain.",
-   "Anak saleh lahir dari pendidikan dan doa yang tidak putus dari orang tuanya."
-  ],
-  "q": "Amal yang manfaatnya terus mengalir adalah investasi akhirat.",
-  "a": "Bagikan satu ilmu yang kamu tahu kepada orang lain hari ini.",
-  "ref": "HR. Muslim"
+  "cat": "Hati & Ketenangan",
+  "title": "Memohon Perbaikan Agama, Dunia, dan Akhirat",
+  "ar": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+  "lat": "Allahumma ashlih li dini alladzi huwa 'ishmatu amri, wa ashlih li dunyaya allati fiha ma'asyi, wa ashlih li akhirati allati fiha ma'adi, waj'alil hayata ziyadatan li fi kulli khair, waj'alil mauta rahatan li min kulli syarr.",
+  "arti": "Ya Allah, perbaikilah agamaku yang menjadi penjaga urusanku, perbaikilah duniaku tempat penghidupanku, dan perbaikilah akhiratku tempat kembaliku. Jadikanlah hidup ini tambahan bagiku dalam setiap kebaikan, dan jadikanlah kematian sebagai istirahat bagiku dari setiap keburukan.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Sebaik-baik Kalian Adalah yang Terbaik kepada Keluarganya",
+  "cat": "Hati & Ketenangan",
+  "title": "Memohon Hidayah, Takwa, Kesucian Diri, dan Kecukupan",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+  "lat": "Allahumma inni as'alukal huda wat tuqa wal 'afafa wal ghina.",
+  "arti": "Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, kesucian diri, dan kecukupan.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Pertolongan untuk Berdzikir, Bersyukur, dan Beribadah",
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "lat": "Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik.",
+  "arti": "Ya Allah, tolonglah aku untuk berdzikir kepada-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Rahmat dan Petunjuk yang Lurus",
+  "ar": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+  "lat": "Rabbana atina min ladunka rahmatan wa hayyi' lana min amrina rasyada.",
+  "arti": "Ya Tuhan kami, berilah kami rahmat dari sisi-Mu dan sempurnakanlah petunjuk yang lurus bagi kami dalam urusan kami.",
+  "src": "QS. Al-Kahfi: 10"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Dimaafkan dari Lupa dan Salah",
+  "ar": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا",
+  "lat": "Rabbana la tu'akhidzna in nasina au akhtha'na, rabbana wa la tahmil 'alaina ishran kama hamaltahu 'alalladzina min qablina, rabbana wa la tuhammilna ma la thaqata lana bih, wa'fu 'anna waghfir lana warhamna, anta maulana.",
+  "arti": "Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau salah. Ya Tuhan kami, janganlah Engkau bebankan kepada kami beban berat seperti yang Engkau bebankan kepada orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami.",
+  "src": "QS. Al-Baqarah: 286"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Berlindung dari Syirik",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ",
+  "lat": "Allahumma inni a'udzu bika an usyrika bika wa ana a'lam, wa astaghfiruka lima la a'lam.",
+  "arti": "Ya Allah, aku berlindung kepada-Mu dari menyekutukan-Mu sedang aku mengetahuinya, dan aku memohon ampun kepada-Mu atas apa yang tidak aku ketahui.",
+  "src": "HR. Ahmad"
+ },
+ {
+  "cat": "Hati & Ketenangan",
+  "title": "Memohon Surga dan Berlindung dari Neraka",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+  "lat": "Allahumma inni as'alukal jannata wa a'udzu bika minan nar.",
+  "arti": "Ya Allah, aku memohon surga kepada-Mu dan berlindung kepada-Mu dari neraka.",
+  "src": "HR. Abu Dawud dan Ibnu Majah"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Menjenguk Orang Sakit",
+  "ar": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  "lat": "La ba'sa thahurun insya Allah.",
+  "arti": "Tidak mengapa, semoga sakit ini menjadi penyuci dosa, insya Allah.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Saat Merasa Sakit di Badan",
+  "ar": "بِسْمِ اللَّهِ ثَلَاثًا ثُمَّ أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+  "lat": "Bismillah (3 kali), lalu: A'udzu billahi wa qudratihi min syarri ma ajidu wa uhadzir (7 kali).",
+  "arti": "Letakkan tangan di bagian yang sakit, ucapkan bismillah tiga kali, lalu tujuh kali: aku berlindung kepada Allah dan kekuasaan-Nya dari keburukan yang kurasakan dan yang kukhawatirkan.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Perlindungan",
+  "title": "Kesehatan Badan, Pendengaran, dan Penglihatan",
+  "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
+  "lat": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi bashari, la ilaha illa anta.",
+  "arti": "Ya Allah, sehatkanlah badanku. Ya Allah, sehatkanlah pendengaranku. Ya Allah, sehatkanlah penglihatanku. Tiada tuhan selain Engkau.",
+  "src": "HR. Abu Dawud"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Berlindung dari Cemas, Malas, dan Lilitan Utang",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْجُبْنِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+  "lat": "Allahumma inni a'udzu bika minal hammi wal hazan, wal 'ajzi wal kasal, wal bukhli wal jubn, wa dhala'id dain wa ghalabatir rijal.",
+  "arti": "Ya Allah, aku berlindung kepada-Mu dari cemas dan sedih, lemah dan malas, kikir dan pengecut, lilitan utang, dan tekanan orang lain.",
+  "src": "HR. Bukhari"
+ },
+ {
+  "cat": "Ilmu & Rezeki",
+  "title": "Doa Nabi Musa Memohon Kebaikan",
+  "ar": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+  "lat": "Rabbi inni lima anzalta ilayya min khairin faqir.",
+  "arti": "Ya Tuhanku, sesungguhnya aku sangat membutuhkan kebaikan yang Engkau turunkan kepadaku.",
+  "src": "QS. Al-Qashash: 24"
+ },
+ {
   "cat": "Keluarga",
-  "p": [
-   "Rumah adalah tempat pertama akhlak diuji. Banyak orang ramah di luar tetapi mudah kasar di rumah.",
-   "Rasulullah menyebut bahwa orang terbaik adalah yang terbaik kepada keluarganya, dan beliau sendiri teladan dalam hal itu.",
-   "Mulai dari hal kecil: berkata lembut, membantu pekerjaan rumah, dan mendengarkan dengan sungguh-sungguh."
-  ],
-  "q": "Kebaikan yang paling bernilai dimulai dari rumah sendiri.",
-  "a": "Ucapkan terima kasih dan doa kebaikan kepada pasangan atau anggota keluarga hari ini.",
-  "ref": "HR. Tirmidzi"
+  "title": "Mendoakan Pengantin",
+  "ar": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+  "lat": "Barakallahu laka wa baraka 'alaika wa jama'a bainakuma fi khair.",
+  "arti": "Semoga Allah memberkahimu, melimpahkan berkah atasmu, dan mempersatukan kalian berdua dalam kebaikan.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
  },
  {
-  "title": "Setiap Anak Dilahirkan di Atas Fitrah",
   "cat": "Keluarga",
-  "p": [
-   "Setiap anak lahir dengan fitrah yang bersih. Lingkungan dan pendidikan orang tua yang banyak membentuk arah hidupnya.",
-   "Anak lebih banyak meniru daripada mendengar. Teladan salat, jujur, dan sayang kepada orang lain lebih kuat daripada nasihat panjang.",
-   "Jangan lupa doakan anak-anak dalam setiap salat. Doa orang tua adalah bekal terbaik bagi mereka."
-  ],
-  "q": "Teladan orang tua adalah pelajaran pertama bagi anak.",
-  "a": "Ajak anak atau adik salat bersama, atau bacakan mereka satu kisah nabi.",
-  "ref": "HR. Bukhari dan Muslim"
+  "title": "Memohonkan Perlindungan untuk Anak",
+  "ar": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+  "lat": "U'idzukuma bikalimatillahit tammati min kulli syaithanin wa hammah, wa min kulli 'ainin lammah.",
+  "arti": "Aku memohonkan perlindungan bagi kalian berdua dengan kalimat-kalimat Allah yang sempurna, dari setiap setan, binatang berbisa, dan pandangan mata yang jahat. Untuk satu anak, ucapkan u'idzuka.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Jauhilah Prasangka Buruk",
-  "cat": "Hati",
-  "p": [
-   "Prasangka buruk sering membuat kita menyimpulkan niat orang lain tanpa bukti. Padahal belum tentu benar.",
-   "Rasulullah memperingatkan agar menjauhi prasangka karena ia adalah ucapan yang paling dusta.",
-   "Cara menjaganya: bertanya langsung, memberi kesempatan menjelaskan, dan mencari alasan baik lebih dulu."
-  ],
-  "q": "Berbaik sangka menenangkan hati dan menjaga hubungan.",
-  "a": "Hari ini, cari satu alasan baik untuk perilaku seseorang yang sempat membuatmu kesal.",
-  "ref": "HR. Bukhari dan Muslim"
+  "cat": "Keluarga",
+  "title": "Doa Nabi Zakariya Memohon Keturunan",
+  "ar": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
+  "lat": "Rabbi la tadzarni fardan wa anta khairul waritsin.",
+  "arti": "Ya Tuhanku, janganlah Engkau biarkan aku hidup seorang diri, dan Engkaulah pewaris yang terbaik.",
+  "src": "QS. Al-Anbiya: 89"
  },
  {
-  "title": "Menepati Janji",
-  "cat": "Akhlak",
-  "p": [
-   "Janji adalah amanah yang akan dimintai pertanggungjawaban. Allah memerintahkan kita memenuhi janji.",
-   "Menepati janji membangun kepercayaan. Sekali kita lalai, orang akan sulit mempercayai kita lagi.",
-   "Jika ragu bisa menepati, lebih baik jangan berjanji. Dan jika berhalangan, kabari dengan jujur."
-  ],
-  "q": "Janji yang ditepati menjaga kepercayaan dan kehormatan.",
-  "a": "Tulis janji yang masih tertunda, lalu selesaikan satu hari ini.",
-  "ref": "QS. Al-Isra: 34"
+  "cat": "Keluarga",
+  "title": "Doa Nabi Ibrahim untuk Keluarga yang Rajin Salat",
+  "ar": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+  "lat": "Rabbij'alni muqimash shalati wa min dzurriyyati, rabbana wa taqabbal du'a.",
+  "arti": "Ya Tuhanku, jadikanlah aku dan anak cucuku orang-orang yang tetap melaksanakan salat. Ya Tuhan kami, kabulkanlah doaku.",
+  "src": "QS. Ibrahim: 40"
  },
  {
-  "title": "Jangan Menunda Melunasi Utang",
-  "cat": "Rezeki",
-  "p": [
-   "Utang adalah tanggung jawab. Rasulullah menyampaikan bahwa jiwa seorang mukmin tergantung pada utangnya sampai dilunasi.",
-   "Berutang hanya untuk kebutuhan yang benar-benar mendesak, dan niatkan sungguh-sungguh untuk membayar.",
-   "Jika sedang kesulitan, bicarakan dengan pemberi utang secara jujur dan cari cara melunasi sedikit demi sedikit."
-  ],
-  "q": "Ringan di hati ketika kewajiban sudah ditunaikan.",
-  "a": "Catat utang atau tanggunganmu, lalu buat rencana pelunasan yang realistis.",
-  "ref": "HR. Tirmidzi dan Ibnu Majah"
+  "cat": "Perjalanan",
+  "title": "Pulang dari Perjalanan",
+  "ar": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ",
+  "lat": "Ayibuna ta'ibuna 'abiduna li rabbina hamidun.",
+  "arti": "Kami kembali dengan bertaubat, beribadah, dan memuji Tuhan kami.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Hasil Kerja Tangan Sendiri",
-  "cat": "Rezeki",
-  "p": [
-   "Rasulullah bersabda bahwa tidak ada makanan yang lebih baik daripada hasil kerja tangan sendiri. Nabi Dawud pun makan dari hasil kerjanya.",
-   "Bekerja dengan jujur dan tekun memberi martabat. Pekerjaan apa pun yang halal itu mulia.",
-   "Jangan malu dengan pekerjaan yang sederhana. Yang penting halal, jujur, dan dikerjakan dengan baik."
-  ],
-  "q": "Pekerjaan halal yang dikerjakan dengan jujur adalah kemuliaan.",
-  "a": "Kerjakan tugas hari ini dengan teliti, seolah Allah yang menilainya.",
-  "ref": "HR. Bukhari"
+  "cat": "Perjalanan",
+  "title": "Melepas Orang yang Bepergian",
+  "ar": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
+  "lat": "Astaudi'ullaha dinaka wa amanataka wa khawatima 'amalik.",
+  "arti": "Aku titipkan kepada Allah agamamu, amanahmu, dan penutup amalmu.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
  },
  {
-  "title": "Mukmin yang Kuat",
-  "cat": "Motivasi",
-  "p": [
-   "Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan.",
-   "Kuat di sini luas maknanya: kuat iman, sehat badan, matang ilmu, dan tangguh menghadapi ujian.",
-   "Bersungguh-sungguhlah dalam hal yang bermanfaat, mintalah pertolongan Allah, dan jangan merasa lemah."
-  ],
-  "q": "Kuatkan diri, mohon pertolongan Allah, dan jangan menyerah.",
-  "a": "Pilih satu hal untuk dikuatkan minggu ini: ibadah, kesehatan, atau ilmu.",
-  "ref": "HR. Muslim"
+  "cat": "Ibadah",
+  "title": "Doa Rukuk",
+  "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+  "lat": "Subhana rabbiyal 'azhim.",
+  "arti": "Maha Suci Tuhanku Yang Maha Agung.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Makan Secukupnya",
-  "cat": "Kesehatan",
-  "p": [
-   "Rasulullah mengajarkan agar tidak memenuhi perut secara berlebihan. Cukup beberapa suap yang menegakkan punggung.",
-   "Jika perlu lebih, bagilah perut menjadi sepertiga untuk makanan, sepertiga untuk minuman, dan sepertiga untuk napas.",
-   "Makan secukupnya menjaga kesehatan, membuat badan ringan untuk ibadah, dan menumbuhkan rasa syukur."
-  ],
-  "q": "Berhenti sebelum kenyang adalah latihan mengendalikan diri.",
-  "a": "Di makan berikutnya, berhenti satu atau dua suap sebelum benar-benar kenyang.",
-  "ref": "HR. Tirmidzi dan Ibnu Majah"
+  "cat": "Ibadah",
+  "title": "Doa Iktidal",
+  "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ",
+  "lat": "Sami'allahu liman hamidah, rabbana lakal hamd.",
+  "arti": "Allah mendengar orang yang memuji-Nya. Ya Tuhan kami, bagi-Mu segala puji.",
+  "src": "HR. Bukhari"
  },
  {
-  "title": "Kebaikan Seberat Zarrah",
-  "cat": "Amal",
-  "p": [
-   "Allah menjanjikan bahwa siapa yang berbuat kebaikan seberat zarrah akan melihat balasannya, begitu pula keburukan.",
-   "Ini mengajarkan kita agar tidak meremehkan amal kecil. Senyum, bantuan ringan, dan doa singkat semuanya dicatat.",
-   "Juga mengingatkan agar waspada pada dosa kecil yang dianggap sepele."
-  ],
-  "q": "Tidak ada kebaikan yang terlalu kecil di sisi Allah.",
-  "a": "Lakukan tiga kebaikan kecil hari ini dan jangan menunda yang bisa dikerjakan sekarang.",
-  "ref": "QS. Az-Zalzalah: 7-8"
+  "cat": "Ibadah",
+  "title": "Duduk di Antara Dua Sujud",
+  "ar": "رَبِّ اغْفِرْ لِي وَارْحَمْنِي وَاجْبُرْنِي وَارْفَعْنِي وَارْزُقْنِي وَاهْدِنِي وَعَافِنِي",
+  "lat": "Rabbighfir li warhamni wajburni warfa'ni warzuqni wahdini wa 'afini.",
+  "arti": "Ya Tuhanku, ampunilah aku, rahmatilah aku, cukupkanlah kekuranganku, tinggikanlah derajatku, berilah aku rezeki, tunjukilah aku, dan sehatkanlah aku.",
+  "src": "HR. Abu Dawud dan Tirmidzi"
  },
  {
-  "title": "Pilih Teman yang Baik",
-  "cat": "Akhlak",
-  "p": [
-   "Seseorang cenderung mengikuti kebiasaan temannya. Karena itu perhatikan siapa yang kita jadikan teman dekat.",
-   "Teman yang baik mengingatkan saat lalai, mendoakan saat jauh, dan mengajak kepada kebaikan.",
-   "Jadilah juga teman yang baik bagi orang lain, karena kita pun memengaruhi mereka."
-  ],
-  "q": "Teman yang baik adalah bagian dari doa yang dikabulkan.",
-  "a": "Hubungi satu teman yang baik dan ajak ia melakukan kebaikan bersama.",
-  "ref": "HR. Abu Dawud dan Tirmidzi"
+  "cat": "Ibadah",
+  "title": "Perlindungan Setelah Tasyahud Akhir",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+  "lat": "Allahumma inni a'udzu bika min 'adzabi jahannam, wa min 'adzabil qabr, wa min fitnatil mahya wal mamat, wa min syarri fitnatil masihid dajjal.",
+  "arti": "Ya Allah, aku berlindung kepada-Mu dari azab Jahanam, azab kubur, fitnah kehidupan dan kematian, serta keburukan fitnah Al-Masih Ad-Dajjal.",
+  "src": "HR. Muslim"
  },
  {
-  "title": "Lihatlah ke Bawah, Bukan ke Atas",
-  "cat": "Syukur",
-  "p": [
-   "Rasulullah menasihati agar kita melihat kepada orang yang keadaannya di bawah kita, bukan yang di atas, supaya kita tidak meremehkan nikmat Allah.",
-   "Terus-menerus melihat orang yang lebih beruntung membuat hati merasa kurang. Padahal banyak yang bahkan belum memiliki apa yang kita punya.",
-   "Ini bukan merendahkan orang lain, tetapi cara menumbuhkan syukur dan empati."
-  ],
-  "q": "Syukur tumbuh ketika kita menghitung apa yang ada.",
-  "a": "Tuliskan lima nikmat yang sering kamu lupakan, lalu ucapkan alhamdulillah.",
-  "ref": "HR. Muslim"
+  "cat": "Ibadah",
+  "title": "Doa Tambahan Setelah Wudu",
+  "ar": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+  "lat": "Allahummaj'alni minat tawwabina waj'alni minal mutathahhirin.",
+  "arti": "Ya Allah, jadikanlah aku termasuk orang-orang yang bertaubat dan orang-orang yang menyucikan diri.",
+  "src": "HR. Tirmidzi"
  },
  {
-  "title": "Allah Dekat dan Mengabulkan Doa",
-  "cat": "Doa",
-  "p": [
-   "Ketika hamba bertanya tentang Allah, Allah menjawab bahwa Dia dekat dan mengabulkan doa orang yang berdoa kepada-Nya.",
-   "Tidak ada perantara dan tidak ada jam khusus yang membatasi. Kita bisa berdoa kapan saja dan di mana saja.",
-   "Yang diminta Allah dari kita adalah memenuhi perintah-Nya dan beriman kepada-Nya agar kita mendapat petunjuk."
-  ],
-  "q": "Kamu tidak perlu berteriak, karena Allah dekat.",
-  "a": "Sampaikan satu hajatmu kepada Allah dengan bahasamu sendiri setelah salat.",
-  "ref": "QS. Al-Baqarah: 186"
+  "cat": "Ibadah",
+  "title": "Memohon Amal Diterima",
+  "ar": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+  "lat": "Rabbana taqabbal minna innaka antas sami'ul 'alim.",
+  "arti": "Ya Tuhan kami, terimalah dari kami. Sesungguhnya Engkaulah Yang Maha Mendengar lagi Maha Mengetahui.",
+  "src": "QS. Al-Baqarah: 127"
+ },
+ {
+  "cat": "Ibadah",
+  "title": "Takbir Hari Raya",
+  "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ",
+  "lat": "Allahu akbar, Allahu akbar, Allahu akbar, la ilaha illallahu wallahu akbar, Allahu akbar wa lillahil hamd.",
+  "arti": "Allah Maha Besar (3 kali). Tiada tuhan selain Allah, dan Allah Maha Besar. Allah Maha Besar, dan bagi Allah segala puji.",
+  "src": "Dikumandangkan pada hari raya"
+ },
+ {
+  "cat": "Ziarah & Jenazah",
+  "title": "Salam Ziarah Kubur",
+  "ar": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ نَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+  "lat": "Assalamu 'alaikum ahlad diyari minal mu'minina wal muslimin, wa inna insya Allahu bikum lahiqun, nas'alullaha lana wa lakumul 'afiyah.",
+  "arti": "Salam sejahtera atas kalian, penghuni negeri ini dari kaum mukmin dan muslim. Kami insya Allah akan menyusul kalian. Kami memohon kepada Allah keselamatan untuk kami dan untuk kalian.",
+  "src": "HR. Muslim"
+ },
+ {
+  "cat": "Ziarah & Jenazah",
+  "title": "Mendoakan Jenazah",
+  "ar": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ",
+  "lat": "Allahummaghfir lahu warhamhu wa 'afihi wa'fu 'anhu.",
+  "arti": "Ya Allah, ampunilah dia, rahmatilah dia, selamatkanlah dia, dan maafkanlah dia.",
+  "src": "HR. Muslim"
  }
 ]
