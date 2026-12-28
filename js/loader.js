@@ -24,17 +24,21 @@
     motivasi: ["q", "tag"]
   };
 
-  /* Bersihkan service worker lama (jika pernah terpasang) agar tampilan terbaru selalu tampil. */
+  /* PWA: daftarkan service worker (hanya di https atau localhost) dan tangkap tombol "Pasang". */
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.getRegistrations().then(function (rs) {
-      rs.forEach(function (r) { r.unregister(); });
-    }).catch(function () {});
-    if (window.caches) {
-      caches.keys().then(function (ks) {
-        ks.filter(function (k) { return k.indexOf("tamanilmu") === 0; }).forEach(function (k) { caches.delete(k); });
-      }).catch(function () {});
-    }
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function (e) { console.warn("[TamanIlmu] service worker gagal:", e); });
+    });
   }
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    window.__installEvt = e;
+    if (window.__onInstallReady) window.__onInstallReady();
+  });
+  window.addEventListener("appinstalled", function () {
+    window.__installEvt = null;
+    if (window.__onInstallReady) window.__onInstallReady();
+  });
 
   function showError(msg) {
     var el = document.getElementById("p-home");
