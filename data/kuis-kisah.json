@@ -1,0 +1,366 @@
+[
+ {
+  "k": "kisah-yusuf-1",
+  "q": "Apa isi mimpi Yusuf?",
+  "o": [
+   "Sebelas bintang, matahari, dan bulan sujud kepadanya",
+   "Tujuh sapi gemuk dimakan tujuh sapi kurus",
+   "Api menyala di sebuah gunung"
+  ],
+  "a": 0,
+  "e": "Itulah mimpi yang ia ceritakan kepada ayahnya."
+ },
+ {
+  "k": "kisah-yusuf-1",
+  "q": "Mengapa Ya'qub melarang Yusuf menceritakan mimpinya kepada saudara-saudaranya?",
+  "o": [
+   "Khawatir mereka membuat tipu daya karena iri",
+   "Karena mimpi itu tidak penting",
+   "Karena mimpi harus dirahasiakan selamanya"
+  ],
+  "a": 0,
+  "e": "Ya'qub mengenal hati anak-anaknya dan menyadari bahaya iri hati."
+ },
+ {
+  "k": "kisah-yusuf-2",
+  "q": "Apa yang dilakukan saudara-saudara Yusuf kepadanya?",
+  "o": [
+   "Memasukkannya ke dasar sumur",
+   "Mengusirnya ke padang pasir",
+   "Menyerahkannya kepada raja"
+  ],
+  "a": 0,
+  "e": "Mereka melemparkannya ke dalam sumur dan berbohong kepada ayahnya."
+ },
+ {
+  "k": "kisah-yusuf-2",
+  "q": "Bagaimana sikap Ya'qub saat dibohongi?",
+  "o": [
+   "Memilih kesabaran yang baik dan memohon pertolongan Allah",
+   "Membalas dengan kemarahan",
+   "Menyalahkan Yusuf"
+  ],
+  "a": 0,
+  "e": "Ya'qub memilih kesabaran yang baik."
+ },
+ {
+  "k": "kisah-yusuf-3",
+  "q": "Siapa yang menemukan Yusuf di dalam sumur?",
+  "o": [
+   "Kafilah yang lewat",
+   "Para saudaranya",
+   "Pelayan raja"
+  ],
+  "a": 0,
+  "e": "Seorang pengambil air dari kafilah menemukannya."
+ },
+ {
+  "k": "kisah-yusuf-3",
+  "q": "Apa yang Allah anugerahkan kepada Yusuf ketika ia dewasa?",
+  "o": [
+   "Hikmah dan ilmu",
+   "Pasukan dan mahkota",
+   "Kebun dan ternak"
+  ],
+  "a": 0,
+  "e": "Allah memberinya hikmah dan ilmu."
+ },
+ {
+  "k": "kisah-yusuf-4",
+  "q": "Apa jawaban Yusuf saat digoda?",
+  "o": [
+   "Aku berlindung kepada Allah",
+   "Aku akan memikirkannya dulu",
+   "Aku akan melapor besok"
+  ],
+  "a": 0,
+  "e": "Yusuf langsung berlindung kepada Allah."
+ },
+ {
+  "k": "kisah-yusuf-4",
+  "q": "Bagian baju Yusuf yang koyak, yang menjadi bukti kebenarannya, adalah...",
+  "o": [
+   "Bagian belakang",
+   "Bagian depan",
+   "Bagian lengan"
+  ],
+  "a": 0,
+  "e": "Baju yang koyak di belakang menunjukkan Yusuf berusaha lari."
+ },
+ {
+  "k": "kisah-yusuf-5",
+  "q": "Apa pilihan Yusuf ketika diancam akan dipenjara?",
+  "o": [
+   "Penjara lebih ia sukai daripada maksiat",
+   "Menuruti keinginan mereka",
+   "Melarikan diri dari Mesir"
+  ],
+  "a": 0,
+  "e": "Yusuf berdoa bahwa penjara lebih ia sukai."
+ },
+ {
+  "k": "kisah-yusuf-5",
+  "q": "Apa yang dikatakan para wanita saat melihat Yusuf?",
+  "o": [
+   "Ini tidak lain adalah malaikat yang mulia",
+   "Ini seorang raja",
+   "Ini seorang pencuri"
+  ],
+  "a": 0,
+  "e": "Mereka kagum hingga memotong jari-jari mereka."
+ },
+ {
+  "k": "kisah-yusuf-6",
+  "q": "Hal pertama yang disampaikan Yusuf kepada kedua temannya adalah...",
+  "o": [
+   "Ajakan kepada tauhid",
+   "Takwil mimpi mereka",
+   "Rencana melarikan diri"
+  ],
+  "a": 0,
+  "e": "Yusuf mendahulukan dakwah tauhid sebelum menakwilkan mimpi."
+ },
+ {
+  "k": "kisah-yusuf-6",
+  "q": "Mengapa Yusuf tinggal lebih lama di penjara?",
+  "o": [
+   "Orang yang diminta menyebutnya lupa karena setan",
+   "Raja menghukumnya lagi",
+   "Ia menolak keluar"
+  ],
+  "a": 0,
+  "e": "Orang yang selamat itu dibuat lupa oleh setan."
+ },
+ {
+  "k": "kisah-yusuf-7",
+  "q": "Apa isi mimpi raja Mesir?",
+  "o": [
+   "Tujuh sapi gemuk dimakan tujuh sapi kurus",
+   "Sebelas bintang bersujud",
+   "Api membakar istana"
+  ],
+  "a": 0,
+  "e": "Mimpi itu ditakwilkan Yusuf sebagai tujuh tahun subur dan tujuh tahun paceklik."
+ },
+ {
+  "k": "kisah-yusuf-7",
+  "q": "Jabatan apa yang diminta Yusuf?",
+  "o": [
+   "Bendaharawan negeri",
+   "Panglima perang",
+   "Hakim kota"
+  ],
+  "a": 0,
+  "e": "Yusuf meminta mengurus perbendaharaan karena pandai menjaga dan berpengetahuan."
+ },
+ {
+  "k": "kisah-yusuf-8",
+  "q": "Apa yang diminta Yusuf agar mereka datang lagi?",
+  "o": [
+   "Membawa saudara mereka dari pihak ayah",
+   "Membawa semua harta",
+   "Membawa raja mereka"
+  ],
+  "a": 0,
+  "e": "Yusuf meminta mereka membawa saudara dari pihak ayah."
+ },
+ {
+  "k": "kisah-yusuf-8",
+  "q": "Kepada siapa Ya'qub mengadukan kesedihannya?",
+  "o": [
+   "Hanya kepada Allah",
+   "Kepada para pembesar",
+   "Kepada tetangganya"
+  ],
+  "a": 0,
+  "e": "Ya'qub berkata hanya kepada Allah ia mengadukan kesedihannya."
+ },
+ {
+  "k": "kisah-yusuf-9",
+  "q": "Apa kunci kemuliaan yang disebut Yusuf?",
+  "o": [
+   "Takwa dan sabar",
+   "Harta dan jabatan",
+   "Kekuatan dan keberanian"
+  ],
+  "a": 0,
+  "e": "Siapa yang bertakwa dan bersabar, Allah tidak menyia-nyiakan pahalanya."
+ },
+ {
+  "k": "kisah-yusuf-9",
+  "q": "Bagaimana Yusuf menanggapi kesalahan saudara-saudaranya?",
+  "o": [
+   "Memaafkan dan mendoakan ampunan",
+   "Menghukum mereka",
+   "Mengusir mereka dari Mesir"
+  ],
+  "a": 0,
+  "e": "Yusuf berkata tidak ada cercaan atas mereka hari itu."
+ },
+ {
+  "k": "kisah-yusuf-10",
+  "q": "Apa yang dilakukan dengan baju Yusuf kepada Ya'qub?",
+  "o": [
+   "Diletakkan di wajahnya hingga ia dapat melihat kembali",
+   "Dijual kepada pedagang",
+   "Disimpan sebagai kenang-kenangan"
+  ],
+  "a": 0,
+  "e": "Ya'qub dapat melihat kembali setelah baju itu diletakkan di wajahnya."
+ },
+ {
+  "k": "kisah-yusuf-10",
+  "q": "Apa permintaan terakhir Yusuf dalam doanya?",
+  "o": [
+   "Wafat dalam keadaan Islam dan digabungkan dengan orang saleh",
+   "Kekuasaan yang kekal",
+   "Harta yang melimpah"
+  ],
+  "a": 0,
+  "e": "Setelah semua nikmat dunia, ia meminta husnul khatimah."
+ },
+ {
+  "k": "kisah-bilal-1",
+  "q": "Dari mana ibu Bilal berasal menurut riwayat sirah?",
+  "o": [
+   "Habasyah (Ethiopia)",
+   "Yaman",
+   "Syam",
+   "Persia"
+  ],
+  "a": 0,
+  "e": "Bilal lahir di Makkah dari ibu asal Habasyah."
+ },
+ {
+  "k": "kisah-bilal-1",
+  "q": "Kalimat apa yang terus diucapkan Bilal saat disiksa?",
+  "o": [
+   "Ahad, Ahad",
+   "Subhanallah",
+   "Allahu akbar",
+   "Hasbunallah"
+  ],
+  "a": 0,
+  "e": "Ia mengulang kata Ahad, Allah Maha Esa."
+ },
+ {
+  "k": "kisah-bilal-2",
+  "q": "Siapa yang memerdekakan Bilal?",
+  "o": [
+   "Abu Bakar ash-Shiddiq",
+   "Umar bin Khattab",
+   "Utsman bin Affan",
+   "Ali bin Abi Thalib"
+  ],
+  "a": 0,
+  "e": "Abu Bakar membeli lalu memerdekakan Bilal karena Allah."
+ },
+ {
+  "k": "kisah-bilal-2",
+  "q": "Umar menyebut Bilal dengan gelar apa?",
+  "o": [
+   "Sayyid kita",
+   "Hamba kita",
+   "Penjaga kita",
+   "Pelayan kita"
+  ],
+  "a": 0,
+  "e": "Umar berkata Abu Bakar telah memerdekakan sayyid kita."
+ },
+ {
+  "k": "kisah-bilal-3",
+  "q": "Apa jabatan Bilal di Madinah?",
+  "o": [
+   "Muazin Rasulullah",
+   "Panglima perang",
+   "Hakim",
+   "Penulis wahyu"
+  ],
+  "a": 0,
+  "e": "Bilal menjadi muazin pertama dalam Islam."
+ },
+ {
+  "k": "kisah-bilal-3",
+  "q": "Mengapa Nabi menyuruh lafaz adzan diajarkan kepada Bilal?",
+  "o": [
+   "Suaranya lebih lantang",
+   "Ia paling tua",
+   "Ia paling kaya",
+   "Ia paling pandai menulis"
+  ],
+  "a": 0,
+  "e": "Nabi bersabda bahwa suara Bilal lebih lantang."
+ },
+ {
+  "k": "kisah-bilal-4",
+  "q": "Apa yang Nabi dengar di surga dari Bilal?",
+  "o": [
+   "Suara langkah sandalnya",
+   "Suara adzannya",
+   "Suara tilawahnya",
+   "Suara tasbihnya"
+  ],
+  "a": 0,
+  "e": "Nabi mendengar suara langkah sandal Bilal di depan beliau."
+ },
+ {
+  "k": "kisah-bilal-4",
+  "q": "Amalan Bilal yang disebut dalam hadis itu adalah...",
+  "o": [
+   "Salat setelah berwudu",
+   "Puasa setiap hari",
+   "Sedekah setiap pekan",
+   "Membaca Al-Qur'an semalam suntuk"
+  ],
+  "a": 0,
+  "e": "Setiap bersuci ia salat dengan wudunya."
+ },
+ {
+  "k": "kisah-bilal-5",
+  "q": "Dalam Perang Badar, tokoh yang dahulu menyiksa Bilal bernama...",
+  "o": [
+   "Umayyah bin Khalaf",
+   "Abu Jahal",
+   "Abu Thalib",
+   "Khalid bin Walid"
+  ],
+  "a": 0,
+  "e": "Umayyah bin Khalaf terbunuh dalam perang Badar menurut riwayat Bukhari."
+ },
+ {
+  "k": "kisah-bilal-5",
+  "q": "Apa pelajaran utama dari bab Badar?",
+  "o": [
+   "Allah menolong orang yang bersabar",
+   "Dendam harus dibalas",
+   "Kekuatan fisik menentukan segalanya",
+   "Perang adalah tujuan utama"
+  ],
+  "a": 0,
+  "e": "Balasan atas kezaliman ada di tangan Allah."
+ },
+ {
+  "k": "kisah-bilal-6",
+  "q": "Menurut riwayat masyhur, di mana Bilal adzan saat Fathu Makkah?",
+  "o": [
+   "Di atas Kabah",
+   "Di Masjid Nabawi",
+   "Di Gunung Uhud",
+   "Di Padang Arafah"
+  ],
+  "a": 0,
+  "e": "Bilal naik ke atas Kabah lalu adzan."
+ },
+ {
+  "k": "kisah-bilal-6",
+  "q": "Ayat mana yang dikutip di akhir kisah Bilal?",
+  "o": [
+   "QS. Al-Hujurat: 13",
+   "QS. Al-Ikhlas: 1",
+   "QS. Al-Baqarah: 255",
+   "QS. Yusuf: 4"
+  ],
+  "a": 0,
+  "e": "Yang paling mulia di sisi Allah adalah yang paling bertakwa."
+ }
+]
