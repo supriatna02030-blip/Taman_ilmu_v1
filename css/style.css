@@ -281,3 +281,32 @@ footer.note{text-align:center;color:var(--muted);font-size:.72rem;padding:14px 0
 .gres .link{margin-top:8px;font-size:.82rem}
 .about a.mail{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (hover:hover){.hit:hover{background:var(--surface2)}}
+
+/* ---- V2.5: ibadah dan gambar ---- */
+.ibbody{display:flex;flex-direction:column}
+.ibsel{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);font:inherit}
+.ibrow{display:flex;gap:8px;margin:10px 0 16px}
+.pnext{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);margin-bottom:14px}
+.pnext small{font-size:.74rem;font-weight:700;color:var(--gold)}
+.pnext b{font-family:var(--f-display);font-size:1.6rem;line-height:1.2}
+.pnext span{font-size:.85rem;color:var(--muted)}
+.ptimes{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.pt{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.95rem}
+.pt:last-child{border-bottom:0}
+.pt b{font-variant-numeric:tabular-nums}
+.pt.dim{color:var(--muted)}
+.pt.next{background:var(--soft);color:var(--accent);font-weight:700}
+.bnum{display:block;font-family:var(--f-display);font-size:2.4rem;line-height:1.1}
+.dial{display:block;margin:10px auto;width:min(74vw,290px)}
+.dial .ring{fill:var(--surface2);stroke:var(--line);stroke-width:2}
+.dial .tk line{stroke:var(--muted);stroke-width:1.5}
+.dial text{fill:var(--muted);font:700 11px var(--f-body);text-anchor:middle;dominant-baseline:middle}
+.dial .nd{stroke:var(--gold);stroke-width:2.5;stroke-linecap:round}
+.dial .kb{fill:var(--gold)}
+.dial .me{fill:var(--accent)}
+.dial .hub{fill:var(--accent)}
+.tsar{font-family:var(--f-ar);font-size:2rem;line-height:1.8;margin-top:10px;color:var(--accent)}
+.tsb{display:grid;place-items:center;width:min(62vw,240px);aspect-ratio:1;margin:8px auto 12px;border-radius:50%;border:2px solid var(--gold-line);background:var(--surface);box-shadow:var(--shadow);font-family:var(--f-display);font-size:4rem;font-weight:600;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.tsb:active{transform:scale(.97);background:var(--soft)}
+.gmimg{display:block;width:100%;max-width:400px;margin:8px auto 14px;border-radius:14px;border:1px solid var(--line)}
+.gmact{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
