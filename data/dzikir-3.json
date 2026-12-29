@@ -1,0 +1,66 @@
+[
+ {
+  "grp": "Pagi",
+  "title": "Perlindungan dari Segala Bahaya",
+  "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "lat": "Bismillahilladzi la yadhurru ma'asmihi syai-un fil ardhi wa la fis sama-i wa huwas sami'ul 'alim.",
+  "arti": "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun di bumi dan di langit yang membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui. HR. Abu Dawud dan Tirmidzi.",
+  "target": 3
+ },
+ {
+  "grp": "Petang",
+  "title": "Perlindungan dari Segala Bahaya",
+  "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "lat": "Bismillahilladzi la yadhurru ma'asmihi syai-un fil ardhi wa la fis sama-i wa huwas sami'ul 'alim.",
+  "arti": "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun di bumi dan di langit yang membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui. HR. Abu Dawud dan Tirmidzi.",
+  "target": 3
+ },
+ {
+  "grp": "Pagi",
+  "title": "Kesehatan Badan, Pendengaran, dan Penglihatan",
+  "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
+  "lat": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi bashari, la ilaha illa anta.",
+  "arti": "Ya Allah, sehatkanlah badanku. Ya Allah, sehatkanlah pendengaranku. Ya Allah, sehatkanlah penglihatanku. Tiada tuhan selain Engkau. HR. Abu Dawud.",
+  "target": 3
+ },
+ {
+  "grp": "Petang",
+  "title": "Kesehatan Badan, Pendengaran, dan Penglihatan",
+  "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
+  "lat": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi bashari, la ilaha illa anta.",
+  "arti": "Ya Allah, sehatkanlah badanku. Ya Allah, sehatkanlah pendengaranku. Ya Allah, sehatkanlah penglihatanku. Tiada tuhan selain Engkau. HR. Abu Dawud.",
+  "target": 3
+ },
+ {
+  "grp": "Pagi",
+  "title": "Memohon Perbaikan Seluruh Urusan",
+  "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+  "lat": "Ya Hayyu ya Qayyumu birahmatika astaghits, ashlih li sya'ni kullahu wa la takilni ila nafsi tharfata 'ain.",
+  "arti": "Wahai Yang Maha Hidup, wahai Yang Maha Berdiri Sendiri, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku dan jangan serahkan aku kepada diriku sendiri walau sekejap mata. HR. Al-Hakim.",
+  "target": 1
+ },
+ {
+  "grp": "Pagi",
+  "title": "Ilmu yang Bermanfaat",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+  "lat": "Allahumma inni as-aluka 'ilman nafi'an, wa rizqan thayyiban, wa 'amalan mutaqabbalan.",
+  "arti": "Ya Allah, aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima. HR. Ibnu Majah.",
+  "target": 1
+ },
+ {
+  "grp": "Setelah Salat",
+  "title": "Memohon Pertolongan untuk Beribadah",
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "lat": "Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik.",
+  "arti": "Ya Allah, tolonglah aku untuk berdzikir kepada-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik. HR. Abu Dawud dan An-Nasa'i.",
+  "target": 1
+ },
+ {
+  "grp": "Setelah Salat",
+  "title": "Tahlil Setelah Subuh dan Magrib",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "lat": "La ilaha illallahu wahdahu la syarika lah, lahul mulku wa lahul hamdu, yuhyi wa yumitu wa huwa 'ala kulli syai-in qadir.",
+  "arti": "Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, Dia menghidupkan dan mematikan, dan Dia Maha Kuasa atas segala sesuatu. Dibaca sepuluh kali setelah salat Subuh dan Magrib. HR. Tirmidzi.",
+  "target": 10
+ }
+]
