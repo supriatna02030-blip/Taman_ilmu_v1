@@ -107,12 +107,17 @@
         a.n = i + 1;
         return a;
       });
-      var s = document.createElement("script");
-      s.src = "js/app.js?v=" + o.v;
-      s.onerror = function () {
-        showError("File js/app.js tidak bisa dimuat.");
-      };
-      document.body.appendChild(s);
+      /* urutan penting: alat ibadah dan gambar dulu, app.js terakhir */
+      ["js/ibadah.js", "js/gambar.js", "js/app.js"].forEach(function (f) {
+        var s = document.createElement("script");
+        s.async = false;
+        s.src = f + "?v=" + o.v;
+        s.onerror = function () {
+          if (f === "js/app.js") showError("File js/app.js tidak bisa dimuat.");
+          else console.warn("[TamanIlmu] " + f + " tidak bisa dimuat");
+        };
+        document.body.appendChild(s);
+      });
     })
     .catch(function (e) {
       console.error(e);
