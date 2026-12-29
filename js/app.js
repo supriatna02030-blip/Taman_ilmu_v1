@@ -2,6 +2,7 @@
 /* ===== CORE ===== */
 const $=id=>document.getElementById(id);
 const IC={
+  scroll:'<path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H8a2 2 0 0 1-2-2z"/><path d="M6 4a2 2 0 0 0-2 2v2h2"/><path d="M10 9h6M10 13h6"/>',
 home:'<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
 book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h13"/>',
 doa:'<path d="M12 21V9M12 9c0-3-2-5-6-5 0 4 2 6 6 5zM12 12c0-3 2-5 6-5 0 4-2 6-6 5z"/>',
@@ -123,7 +124,7 @@ function openSheet(h){
   $("panel").setAttribute("tabindex","-1");$("panel").focus({preventScroll:true});
 }
 function setHash(k,i){try{history.replaceState(null,"",location.pathname+location.search+"#"+KN[k]+"-"+i)}catch(e){}}
-function closeSheet(){const was=!$("sheet").hidden;$("sheet").hidden=true;document.body.style.overflow="";if(was&&location.hash){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
+function closeSheet(){const was=!$("sheet").hidden;$("sheet").hidden=true;if(was&&typeof ksRefresh==="function")ksRefresh();document.body.style.overflow="";if(was&&location.hash){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
 const closeBtn=`<button class="ibtn" data-close onclick="closeSheet()" aria-label="Tutup">${ic("close")}</button>`;
 $("sheet").addEventListener("click",e=>{if(e.target.id==="sheet")closeSheet()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
@@ -157,7 +158,7 @@ function pageHome(){
   const di=dayIdx(),ki=kajianHariIni(),ai=di%ASMA.length,doi=di%DOA.length,mi=di%MOTIVASI.length,ri=di%RENUNGAN.length;
   const k=KAJIAN[ki],a=ASMA[ai],d=DOA[doi],m=MOTIVASI[mi],r=RENUNGAN[ri];
   const date=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),hj=hijri();
-  const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["ibadah","clock","Ibadah","Jadwal salat, kiblat, tasbih"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
+  const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["kisah","scroll","Kisah","Nabi dan sahabat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["ibadah","clock","Ibadah","Jadwal salat, kiblat, tasbih"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
   const lk=S.last!=null&&KAJIAN[S.last]?KAJIAN[S.last]:null;
   const resume=lk?`<button class="resume" onclick="openKajian(${S.last})"><span class="ico">${ic("book")}</span><span class="rt"><small>Lanjut baca</small><b>${lk.title}</b></span>${ic("right")}</button>`:"";
   return `<div class="hero">
@@ -176,6 +177,7 @@ function pageHome(){
     <div class="stat"><b>${S.hafal.length}<small style="font-size:.8rem;color:var(--muted)">/99</small></b><span>Asmaul Husna dihafal</span></div>
   </div>
   ${typeof ibHome==="function"?ibHome():""}
+  ${typeof ksHome==="function"?ksHome():""}
   ${resume}
   <div><div class="sec-head"><h3>Jelajahi</h3></div><div class="tiles">${tiles.map(t=>`<button class="tile" onclick="go('${t[0]}')"><span class="ico">${ic(t[1])}</span><b>${t[2]}</b><span>${t[3]}</span></button>`).join("")}</div></div>
   <div><div class="sec-head"><h3>Hari ini</h3></div><div class="daily">
@@ -313,6 +315,8 @@ function openMotivasi(i){const m=MOTIVASI[i];
 const OPEN={kajian:openKajian,doa:openDoa,dzikir:openDzikir,asma:openAsma,renungan:openRenungan,motivasi:openMotivasi};
 const LIST={kajian:()=>KAJIAN,doa:()=>DOA,dzikir:()=>DZIKIR,asma:()=>ASMA,renungan:()=>RENUNGAN,motivasi:()=>MOTIVASI};
 function openFromHash(){
+  const ks=/^#kisah-([a-z0-9]+)-(\d+)$/.exec(location.hash);
+  if(ks&&typeof openBab==="function"){openBab(ks[1],+ks[2]);return}
   const m=/^#(kajian|doa|dzikir|asma|renungan|motivasi)-(\d+)$/.exec(location.hash);
   if(!m){if(location.hash==="")closeSheet();return}
   const i=+m[2];if(i<LIST[m[1]]().length)OPEN[m[1]](i);
@@ -391,7 +395,7 @@ function pageSetelan(){
   <div class="srow"><div><strong>Reset hafalan Asmaul Husna</strong><p>${S.hafal.length} nama ditandai hafal.</p></div><button class="act" onclick="twoStep(this,resetHafal)">Reset</button></div>
   <div class="srow"><div><strong>Hapus semua simpanan</strong><p>${S.favs.length} item tersimpan.</p></div><button class="act" onclick="twoStep(this,clearFavs)">Hapus</button></div>
   <div class="srow"><div><strong>Tentang &amp; Rujukan</strong><p>Sumber materi dan cara memberi koreksi.</p></div><button class="act" onclick="go('tentang')">Buka</button></div>
-  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.6</span></div>
+  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.7</span></div>
   </div>
   <p class="muted" style="text-align:center">Data tersimpan di peramban perangkat ini dan tidak dikirim ke mana pun.</p>`;
 }
@@ -409,10 +413,10 @@ function pageTentang(){
   row("Sumber rujukan",p("Setiap kajian, doa, dan renungan mencantumkan sumbernya, berupa ayat Al-Qur'an atau riwayat hadits, misalnya QS. Al-Baqarah: 186 atau HR. Bukhari dan Muslim.")+p("Uraian dan terjemahan ditulis ringkas dengan bahasa sehari-hari, sehingga tidak menggantikan terjemahan resmi maupun kitab aslinya."))+
   row("Catatan penting",p("Materi di sini untuk pengingat dan pengenalan, bukan pengganti fatwa atau pengajaran langsung. Untuk persoalan hukum dan pemahaman yang lebih dalam, rujuklah ustaz, ulama, atau kitab yang terpercaya."))+
   row("Privasi",p("TamanIlmu tidak memakai akun. Simpanan, hafalan, ukuran huruf, dan hitungan dzikir hanya disimpan di peramban perangkatmu dan tidak dikirim ke server mana pun. Jenis huruf dimuat dari Google Fonts.")) +
-  `<p class="muted" style="text-align:center">TamanIlmu V2.6</p>`;
+  `<p class="muted" style="text-align:center">TamanIlmu V2.7</p>`;
 }
 
-const PAGES={home:pageHome,kajian:pageKajian,doa:pageDoa,dzikir:()=>{const h=pageDzikir();setTimeout(initDz,0);return h},asma:pageAsma,motivasi:pageMotivasi,simpan:pageSimpan,setelan:pageSetelan,tentang:pageTentang,cari:pageCari,ibadah:()=>pageIbadah()};
+const PAGES={home:pageHome,kajian:pageKajian,doa:pageDoa,dzikir:()=>{const h=pageDzikir();setTimeout(initDz,0);return h},asma:pageAsma,motivasi:pageMotivasi,simpan:pageSimpan,setelan:pageSetelan,tentang:pageTentang,cari:pageCari,ibadah:()=>pageIbadah(),kisah:()=>pageKisah()};
 
 /* ===== INIT ===== */
 $("dock").innerHTML=DOCK.map(d=>`<button data-p="${d[0]}" onclick="go('${d[0]}')" aria-current="false">${ic(d[1])}<span>${d[2]}</span></button>`).join("");
