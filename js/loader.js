@@ -12,7 +12,8 @@
     asma: "ASMA",
     renungan: "RENUNGAN",
     motivasi: "MOTIVASI",
-    kuis: "KUIS"
+    kuis: "KUIS",
+    kisah: "KISAH"
   };
 
   /* Kolom wajib per kategori. Item yang kolomnya kurang dilewati dan dicatat di console. */
@@ -23,7 +24,8 @@
     asma: ["ar", "lat", "arti"],
     renungan: ["t", "body", "ar", "arti", "ref"],
     motivasi: ["q", "tag"],
-    kuis: ["k", "q", "o", "a"]
+    kuis: ["k", "q", "o", "a"],
+    kisah: ["id", "tipe", "nama", "ringkas", "bab"]
   };
 
   /* PWA: daftarkan service worker (hanya di https atau localhost) dan tangkap tombol "Pasang". */
@@ -68,6 +70,7 @@
         return it == null || it[f] === undefined || it[f] === null;
       });
       if (!miss.length && key === "kuis" && (!Array.isArray(it.o) || it.o.length < 2 || typeof it.a !== "number" || it.a >= it.o.length)) miss = ["o/a tidak valid"];
+      if (!miss.length && key === "kisah" && (!Array.isArray(it.bab) || !it.bab.length)) miss = ["bab kosong"];
       if (miss.length) {
         console.warn("[TamanIlmu] " + file + " item #" + (i + 1) + " dilewati, kolom kurang: " + miss.join(", "));
         return false;
@@ -116,7 +119,7 @@
         (window.KUISMAP[q.k] = window.KUISMAP[q.k] || []).push(q);
       });
       /* urutan penting: modul tambahan dulu, app.js terakhir */
-      ["js/ibadah.js", "js/gambar.js", "js/kuis.js", "js/app.js"].forEach(function (f) {
+      ["js/ibadah.js", "js/gambar.js", "js/kuis.js", "js/kisah.js", "js/app.js"].forEach(function (f) {
         var s = document.createElement("script");
         s.async = false;
         s.src = f + "?v=" + o.v;
