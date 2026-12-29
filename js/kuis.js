@@ -1,17 +1,19 @@
 /* TamanIlmu — kuis ringan untuk tiap kajian.
    Data soal ada di data/kuis*.json (dikelompokkan berdasarkan judul kajian oleh loader.js).
    Dimuat sebelum app.js. Urutan pilihan jawaban diacak setiap kali. */
-const KQ={i:0,qs:[],n:0,sc:0,opts:[],ans:false};
+const KQ={key:"",qs:[],n:0,sc:0,opts:[],ans:false},KBACK={};
 const kuisDone=()=>store.get("ti2_kuis",{});
 function kuisFor(i){const k=KAJIAN[i];return(k&&window.KUISMAP&&window.KUISMAP[k.title])||[]}
 
-/* kotak "Uji pemahaman" di bagian bawah kajian */
-function kuisBtn(i){
-  const qs=kuisFor(i);if(!qs.length)return"";
-  const r=kuisDone()[KAJIAN[i].title];
-  return `<div class="kuisbar"><div><b>Uji pemahaman</b><small>${qs.length} soal${r!=null?" · hasil terakhir "+r+"/"+qs.length:""}</small></div><button class="btn sm" onclick="kuisStart(${i})">${r!=null?"Ulangi":"Mulai"}</button></div>`;
+/* kotak "Uji pemahaman": key = judul kajian atau kunci kisah (kisah-yusuf-3) */
+function kuisBox(key){
+  const qs=(window.KUISMAP&&window.KUISMAP[key])||[];if(!qs.length)return"";
+  const r=kuisDone()[key];
+  return `<div class="kuisbar"><div><b>Uji pemahaman</b><small>${qs.length} soal${r!=null?" · hasil terakhir "+r+"/"+qs.length:""}</small></div><button class="btn sm" onclick="kuisRun(${esc(JSON.stringify(key))})">${r!=null?"Ulangi":"Mulai"}</button></div>`;
 }
-function kuisStart(i){KQ.i=i;KQ.qs=kuisFor(i);KQ.n=0;KQ.sc=0;kuisShow()}
+function kuisBtn(i){const t=KAJIAN[i].title;KBACK[t]=()=>openKajian(i);return kuisBox(t)}
+function kuisBtnK(key,back){KBACK[key]=back;return kuisBox(key)}
+function kuisRun(key){KQ.key=key;KQ.qs=(window.KUISMAP&&window.KUISMAP[key])||[];KQ.n=0;KQ.sc=0;if(KQ.qs.length)kuisShow()}
 function kuisShuffle(q){
   const o=q.o.map((t,j)=>({t,c:j===q.a}));
   for(let j=o.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[o[j],o[r]]=[o[r],o[j]]}
@@ -34,9 +36,9 @@ function kuisPick(j){
 }
 function kuisNext(){
   KQ.n++;if(KQ.n<KQ.qs.length){kuisShow();return}
-  const d=kuisDone(),t=KAJIAN[KQ.i].title;d[t]=KQ.sc;store.set("ti2_kuis",d);
+  const d=kuisDone();d[KQ.key]=KQ.sc;store.set("ti2_kuis",d);
   const all=KQ.sc===KQ.qs.length;
   openSheet(`<div class="top"><span class="badge">Hasil kuis</span>${closeBtn}</div>
-  <div class="qscore"><b>${KQ.sc}/${KQ.qs.length}</b><p>${all?"Masyaallah, semuanya benar. Semoga ilmunya menjadi amal.":"Baca lagi kajiannya dengan tenang, lalu coba ulangi."}</p></div>
-  <div class="gmact"><button class="btn" onclick="kuisStart(${KQ.i})">Ulangi</button><button class="btn ghost" onclick="openKajian(${KQ.i})">Kembali ke kajian</button></div>`);
+  <div class="qscore"><b>${KQ.sc}/${KQ.qs.length}</b><p>${all?"Masyaallah, semuanya benar. Semoga ilmunya menjadi amal.":"Baca lagi materinya dengan tenang, lalu coba ulangi."}</p></div>
+  <div class="gmact"><button class="btn" onclick="kuisRun(${esc(JSON.stringify(KQ.key))})">Ulangi</button><button class="btn ghost" onclick="KBACK[KQ.key]&&KBACK[KQ.key]()">Kembali membaca</button></div>`);
 }
