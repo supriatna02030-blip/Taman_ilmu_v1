@@ -20,6 +20,9 @@ heart:'<path d="M12 21c-4-3-8-6-8-10a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 11c0 4
 right:'<path d="M5 12h14M13 6l6 6-6 6"/>',
 left:'<path d="M19 12H5M11 6l-6 6 6 6"/>',
 close:'<path d="M6 6l12 12M18 6L6 18"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5-5 4 4 3-3 4 4"/>',
 shuffle:'<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/>'
 };
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
@@ -93,7 +96,7 @@ function cp(k,i){copyText(T[k](i))}
 const isFav=k=>S.favs.includes(k);
 function favBtn(k){return `<button class="act${isFav(k)?" on":""}" data-fav="${k}" aria-pressed="${isFav(k)}" onclick="toggleFav('${k}')">${ic("bookmark")}<span>${isFav(k)?"Tersimpan":"Simpan"}</span></button>`}
 function cpBtn(k,i){return `<button class="act" onclick="cp('${k}',${i})" aria-label="Salin">${ic("copy")}<span>Salin</span></button>`}
-function shBtn(k,i){return `<a class="act" href="${wa(T[k](i))}" target="_blank" rel="noopener" aria-label="Bagikan ke WhatsApp">${ic("share")}<span>Bagikan</span></a>`}
+function shBtn(k,i){return `<a class="act" href="${wa(T[k](i))}" target="_blank" rel="noopener" aria-label="Bagikan ke WhatsApp">${ic("share")}<span>Bagikan</span></a>`+(typeof imgBtn==="function"?imgBtn(k,i):"")}
 function refreshFav(){document.querySelectorAll("[data-fav]").forEach(b=>{const on=isFav(b.dataset.fav);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.querySelector("span").textContent=on?"Tersimpan":"Simpan"})}
 function toggleFav(k){
   const h=isFav(k);S.favs=h?S.favs.filter(x=>x!==k):[...S.favs,k];store.set("ti2_favs",S.favs);
@@ -146,7 +149,7 @@ function pageHome(){
   const di=dayIdx(),ki=di%KAJIAN.length,ai=di%ASMA.length,doi=di%DOA.length,mi=di%MOTIVASI.length,ri=di%RENUNGAN.length;
   const k=KAJIAN[ki],a=ASMA[ai],d=DOA[doi],m=MOTIVASI[mi],r=RENUNGAN[ri];
   const date=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),hj=hijri();
-  const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
+  const tiles=[["kajian","book","Kajian",KAJIAN.length+" tema singkat"],["doa","doa","Doa Harian",DOA.length+" doa lengkap"],["dzikir","beads","Dzikir","Pagi, petang, setelah salat"],["asma","star","Asmaul Husna","99 nama Allah"],["motivasi","flame","Motivasi","Renungan dan penyemangat"],["ibadah","clock","Ibadah","Jadwal salat, kiblat, tasbih"],["simpan","bookmark","Tersimpan",S.favs.length+" item"]];
   const lk=S.last!=null&&KAJIAN[S.last]?KAJIAN[S.last]:null;
   const resume=lk?`<button class="resume" onclick="openKajian(${S.last})"><span class="ico">${ic("book")}</span><span class="rt"><small>Lanjut baca</small><b>${lk.title}</b></span>${ic("right")}</button>`:"";
   return `<div class="hero">
@@ -162,6 +165,7 @@ function pageHome(){
     <div class="stat"><b>${S.read.length}</b><span>Kajian sudah dibaca</span></div>
     <div class="stat"><b>${S.hafal.length}<small style="font-size:.8rem;color:var(--muted)">/99</small></b><span>Asmaul Husna dihafal</span></div>
   </div>
+  ${typeof ibHome==="function"?ibHome():""}
   ${resume}
   <div><div class="sec-head"><h3>Jelajahi</h3></div><div class="tiles">${tiles.map(t=>`<button class="tile" onclick="go('${t[0]}')"><span class="ico">${ic(t[1])}</span><b>${t[2]}</b><span>${t[3]}</span></button>`).join("")}</div></div>
   <div><div class="sec-head"><h3>Hari ini</h3></div><div class="daily">
@@ -376,7 +380,7 @@ function pageSetelan(){
   <div class="srow"><div><strong>Reset hafalan Asmaul Husna</strong><p>${S.hafal.length} nama ditandai hafal.</p></div><button class="act" onclick="twoStep(this,resetHafal)">Reset</button></div>
   <div class="srow"><div><strong>Hapus semua simpanan</strong><p>${S.favs.length} item tersimpan.</p></div><button class="act" onclick="twoStep(this,clearFavs)">Hapus</button></div>
   <div class="srow"><div><strong>Tentang &amp; Rujukan</strong><p>Sumber materi dan cara memberi koreksi.</p></div><button class="act" onclick="go('tentang')">Buka</button></div>
-  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.4</span></div>
+  <div class="srow"><div><strong>TamanIlmu</strong><p>${KAJIAN.length} kajian · ${DOA.length} doa · ${DZIKIR.length} dzikir · 99 Asmaul Husna</p></div><span class="muted">V2.5</span></div>
   </div>
   <p class="muted" style="text-align:center">Data tersimpan di peramban perangkat ini dan tidak dikirim ke mana pun.</p>`;
 }
@@ -394,10 +398,10 @@ function pageTentang(){
   row("Sumber rujukan",p("Setiap kajian, doa, dan renungan mencantumkan sumbernya, berupa ayat Al-Qur'an atau riwayat hadits, misalnya QS. Al-Baqarah: 186 atau HR. Bukhari dan Muslim.")+p("Uraian dan terjemahan ditulis ringkas dengan bahasa sehari-hari, sehingga tidak menggantikan terjemahan resmi maupun kitab aslinya."))+
   row("Catatan penting",p("Materi di sini untuk pengingat dan pengenalan, bukan pengganti fatwa atau pengajaran langsung. Untuk persoalan hukum dan pemahaman yang lebih dalam, rujuklah ustaz, ulama, atau kitab yang terpercaya."))+
   row("Privasi",p("TamanIlmu tidak memakai akun. Simpanan, hafalan, ukuran huruf, dan hitungan dzikir hanya disimpan di peramban perangkatmu dan tidak dikirim ke server mana pun. Jenis huruf dimuat dari Google Fonts.")) +
-  `<p class="muted" style="text-align:center">TamanIlmu V2.4</p>`;
+  `<p class="muted" style="text-align:center">TamanIlmu V2.5</p>`;
 }
 
-const PAGES={home:pageHome,kajian:pageKajian,doa:pageDoa,dzikir:()=>{const h=pageDzikir();setTimeout(initDz,0);return h},asma:pageAsma,motivasi:pageMotivasi,simpan:pageSimpan,setelan:pageSetelan,tentang:pageTentang,cari:pageCari};
+const PAGES={home:pageHome,kajian:pageKajian,doa:pageDoa,dzikir:()=>{const h=pageDzikir();setTimeout(initDz,0);return h},asma:pageAsma,motivasi:pageMotivasi,simpan:pageSimpan,setelan:pageSetelan,tentang:pageTentang,cari:pageCari,ibadah:()=>pageIbadah()};
 
 /* ===== INIT ===== */
 $("dock").innerHTML=DOCK.map(d=>`<button data-p="${d[0]}" onclick="go('${d[0]}')" aria-current="false">${ic(d[1])}<span>${d[2]}</span></button>`).join("");
