@@ -11,7 +11,8 @@
     dzikir: "DZIKIR",
     asma: "ASMA",
     renungan: "RENUNGAN",
-    motivasi: "MOTIVASI"
+    motivasi: "MOTIVASI",
+    kuis: "KUIS"
   };
 
   /* Kolom wajib per kategori. Item yang kolomnya kurang dilewati dan dicatat di console. */
@@ -21,7 +22,8 @@
     dzikir: ["grp", "title", "ar", "arti", "target"],
     asma: ["ar", "lat", "arti"],
     renungan: ["t", "body", "ar", "arti", "ref"],
-    motivasi: ["q", "tag"]
+    motivasi: ["q", "tag"],
+    kuis: ["k", "q", "o", "a"]
   };
 
   /* PWA: daftarkan service worker (hanya di https atau localhost) dan tangkap tombol "Pasang". */
@@ -65,6 +67,7 @@
       var miss = REQUIRED[key].filter(function (f) {
         return it == null || it[f] === undefined || it[f] === null;
       });
+      if (!miss.length && key === "kuis" && (!Array.isArray(it.o) || it.o.length < 2 || typeof it.a !== "number" || it.a >= it.o.length)) miss = ["o/a tidak valid"];
       if (miss.length) {
         console.warn("[TamanIlmu] " + file + " item #" + (i + 1) + " dilewati, kolom kurang: " + miss.join(", "));
         return false;
@@ -107,8 +110,13 @@
         a.n = i + 1;
         return a;
       });
-      /* urutan penting: alat ibadah dan gambar dulu, app.js terakhir */
-      ["js/ibadah.js", "js/gambar.js", "js/app.js"].forEach(function (f) {
+      /* kuis dikelompokkan per judul kajian */
+      window.KUISMAP = {};
+      (window.KUIS || []).forEach(function (q) {
+        (window.KUISMAP[q.k] = window.KUISMAP[q.k] || []).push(q);
+      });
+      /* urutan penting: modul tambahan dulu, app.js terakhir */
+      ["js/ibadah.js", "js/gambar.js", "js/kuis.js", "js/app.js"].forEach(function (f) {
         var s = document.createElement("script");
         s.async = false;
         s.src = f + "?v=" + o.v;
