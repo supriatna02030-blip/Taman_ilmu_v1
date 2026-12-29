@@ -1,28 +1,35 @@
 {
- "version": "2026-12-29.1",
- "kajian": [
-  "data/kajian.json",
-  "data/kajian-2.json",
-  "data/kajian-3.json"
- ],
- "doa": [
-  "data/doa.json",
-  "data/doa-2.json",
-  "data/doa-3.json"
- ],
- "dzikir": [
-  "data/dzikir.json",
-  "data/dzikir-2.json"
- ],
- "asma": [
-  "data/asmaul-husna.json"
- ],
- "renungan": [
-  "data/renungan.json",
-  "data/renungan-2.json"
- ],
- "motivasi": [
-  "data/motivasi.json",
-  "data/motivasi-2.json"
- ]
+  "version": "2026-12-30.1",
+  "kajian": [
+    "data/kajian.json",
+    "data/kajian-2.json",
+    "data/kajian-3.json",
+    "data/kajian-4.json"
+  ],
+  "doa": [
+    "data/doa.json",
+    "data/doa-2.json",
+    "data/doa-3.json",
+    "data/doa-4.json"
+  ],
+  "dzikir": [
+    "data/dzikir.json",
+    "data/dzikir-2.json",
+    "data/dzikir-3.json"
+  ],
+  "asma": [
+    "data/asmaul-husna.json"
+  ],
+  "renungan": [
+    "data/renungan.json",
+    "data/renungan-2.json"
+  ],
+  "motivasi": [
+    "data/motivasi.json",
+    "data/motivasi-2.json"
+  ],
+  "kuis": [
+    "data/kuis.json",
+    "data/kuis-2.json"
+  ]
 }
