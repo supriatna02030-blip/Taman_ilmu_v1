@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31.1",
+  "version": "2026-12-31.2",
   "kajian": [
     "data/kajian.json",
     "data/kajian-2.json",
@@ -22,11 +22,13 @@
   ],
   "renungan": [
     "data/renungan.json",
-    "data/renungan-2.json"
+    "data/renungan-2.json",
+    "data/renungan-3.json"
   ],
   "motivasi": [
     "data/motivasi.json",
-    "data/motivasi-2.json"
+    "data/motivasi-2.json",
+    "data/motivasi-3.json"
   ],
   "kuis": [
     "data/kuis.json",
@@ -35,6 +37,8 @@
   ],
   "kisah": [
     "data/kisah-yusuf.json",
-    "data/kisah-bilal.json"
+    "data/kisah-bilal.json",
+    "data/kisah-ibrahim.json",
+    "data/kisah-abubakar.json"
   ]
 }
