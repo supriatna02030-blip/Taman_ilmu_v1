@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31.2",
+  "version": "2026-12-31.3",
   "kajian": [
     "data/kajian.json",
     "data/kajian-2.json",
@@ -39,6 +39,10 @@
     "data/kisah-yusuf.json",
     "data/kisah-bilal.json",
     "data/kisah-ibrahim.json",
-    "data/kisah-abubakar.json"
+    "data/kisah-abubakar.json",
+    "data/kisah-adam.json",
+    "data/kisah-nuh.json",
+    "data/kisah-musa.json",
+    "data/kisah-umar.json"
   ]
 }
